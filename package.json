@@ -1,0 +1,13 @@
+{
+  "name": "reels-bot",
+  "private": true,
+  "description": "Daily Instagram Reels for the Sirat-e-Mustaqeem app",
+  "scripts": {
+    "plan": "node scripts/plan.js",
+    "render": "node scripts/render.js",
+    "post": "node scripts/post.js"
+  },
+  "dependencies": {
+    "playwright": "1.66.1"
+  }
+}
