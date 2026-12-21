@@ -5,28 +5,28 @@
    "ok": true,
    "theme": "D2",
    "item": "ayah:41:34",
-   "seconds": 13,
+   "seconds": 30,
    "errors": []
   },
   "hadees": {
    "ok": true,
    "theme": "C3",
    "item": "hadith:19",
-   "seconds": 11,
+   "seconds": 30,
    "errors": []
   },
   "tasbeeh": {
    "ok": true,
    "theme": "H2",
    "item": "tasbeeh:6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b",
-   "seconds": 29.75,
+   "seconds": 30,
    "errors": []
   },
   "asma": {
    "ok": true,
    "theme": "F4",
    "item": "asma:1-2-3",
-   "seconds": 10,
+   "seconds": 30,
    "errors": []
   }
  }
