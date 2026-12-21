@@ -53,6 +53,21 @@
     return { fontPx: plan.a, height: Math.round(plan.tot), maxHeight: PANEL_H, maxLine: Math.round(maxLine), maxWidth: MAXW, ok: plan.tot <= PANEL_H && maxLine <= MAXW + 2 };
   }
 
+  // How wide (at 44px Amiri bold) the Arabic may be so it still fits the text box of each theme family,
+  // worked out from the box sizes in the app's theme files (lines x width, scaled from the smallest font), with room for word wrap.
+  function textLimit(mod) {
+    const box = { sun: [3, 640, 40], tf: [3, 640, 40], oa: [3, 640, 36], mb: [3, 640, 36], sh: [2, 290, 30], f5: [1, 600, 30], f6: [2, 330, 30], f7: [1, 620, 44] }[mod] || [1, 600, 44];
+    const raw = box[0] * box[1] * 44 / box[2];
+    return Math.round(box[0] === 1 ? raw : raw * .8);
+  }
+  // first words of the Arabic + "…", as long as they fit `maxW` at 44px
+  function shortAr(ctx, ar, maxW) {
+    ctx.direction = "rtl"; ctx.font = "700 44px AmiriLocal, serif";
+    const w = String(ar).replace(/\s+/g, " ").trim().split(" "); let out = w[0];
+    for (let i = 1; i < w.length; i++) { const t = out + " " + w[i]; if (ctx.measureText(t + " \u2026").width > maxW) break; out = t; }
+    return out + " \u2026";
+  }
+
   async function init(job) {
     S.job = job;
     await Promise.all([document.fonts.load("700 60px AmiriLocal"), document.fonts.load("400 40px AmiriLocal"), document.fonts.load("400 40px NastaliqLocal")]);
@@ -77,15 +92,32 @@
       S.mix = off => { if (th.snd === "tally") TasThemes.amb(off, off.destination, 0, dur, "wind", 1); else th.pad(off, off.destination, 0, dur, 1); };
     } else if (job.kind === "tasbeeh") {
       // exactly makeTasVideo() + encodeTasVideo() in app.js
-      const t = job.t, T = job.times, taps = [];
-      for (let k = 0; k < t.target; k++) taps.push(A.VLEAD + Math.floor(k / T.per) * T.step);
+      const t0 = job.t, T = job.times, taps = [];
+      for (let k = 0; k < t0.target; k++) taps.push(A.VLEAD + Math.floor(k / T.per) * T.step);
       const V = { taps, th };
-      S.frame = el => A.vidFrame(ctx, V, t, el, T, job.isFatima);
-      S.mix = off => { th.pad(off, off.destination, 0, T.dur, 1); for (let s = 0; s < T.steps; s++) th.click(off, off.destination, A.VLEAD + s * T.step + (th.delay || 0), 1, s % 3); };
-      ctx.font = "700 40px AmiriLocal, serif";
-      fit = { ok: true, note: "counter reel (theme draws its own text)" };
+      // Each theme has a small text box (some only one line). A long tasbeeh (e.g. Ayat ul Kursi) does not fit there, so:
+      // first an intro with the FULL text in the app's quote panel, then the counter with only the first words + "…".
+      const lim = textLimit(th.mod);
+      ctx.direction = "rtl"; ctx.font = "700 44px AmiriLocal, serif";
+      const arW = ctx.measureText(t0.ar || "").width;
+      const long = !job.isFatima && (arW > lim || (t0.en || "").length > 110);
+      let t = t0, L = 0;
+      if (long) {
+        const d = { ar: t0.ar, ur: t0.ur || "", en: t0.en || "", ref: t0.title + " \u00B7 " + t0.target + "x" };
+        const plan = A.shPlan(ctx, d); fit = Object.assign(quoteFit(ctx, plan), { intro: true, arWidth44: Math.round(arW), boxLimit44: lim });
+        L = Math.round(Math.min(25, Math.max(10, 8 + ((d.ar.length + d.ur.length * .4 + d.en.length * .5) / 60))));   // long text: up to 25 s to read
+        t = Object.assign({}, t0, { ar: arW > lim ? shortAr(ctx, t0.ar, Math.min(lim, 600)) : t0.ar, en: "" });
+        S.introFrame = el => { A.shThemeBg(ctx, th, S.logo, el); const a = clamp01((el - .5) / 1.2) * clamp01((L - el) / .7); if (a > 0) A.shDrawText(ctx, plan, d, a); };
+      } else fit = { ok: true, intro: false, arWidth44: Math.round(arW), boxLimit44: lim };
+      S.dur = +(L + T.dur).toFixed(3); S.N = Math.round(S.dur * FPS);
+      S.frame = el => { if (el < L) S.introFrame(el); else A.vidFrame(ctx, V, t, el - L, T, job.isFatima); };
+      S.mix = off => {
+        if (L) { if (th.snd === "tally") TasThemes.amb(off, off.destination, 0, L, "wind", 1); else th.pad(off, off.destination, 0, L, 1); }
+        th.pad(off, off.destination, L, T.dur, 1);
+        for (let s = 0; s < T.steps; s++) th.click(off, off.destination, L + A.VLEAD + s * T.step + (th.delay || 0), 1, s % 3);
+      };
     } else throw new Error("unknown kind " + job.kind);
-    return { N: S.N, dur, fit, theme: th.id + " " + th.label, snd: th.snd };
+    return { N: S.N, dur: S.dur, fit, theme: th.id + " " + th.label, snd: th.snd };
   }
 
   // frames i0 .. i0+n-1 as JPEG (base64, without the data: prefix)

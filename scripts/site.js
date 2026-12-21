@@ -23,7 +23,7 @@ const cards = SLOT_ORDER.map((slot, i) => {
   const s = plan.slots[slot], r = report.slots[slot] || { ok: false, errors: ["not rendered"] };
   const base = plan.date + "-" + slot, mp4 = base + ".mp4", txt = base + ".txt";
   fs.writeFileSync(path.join(SITE, txt), s.caption + "\n");
-  const head = '<h2>' + (i + 1) + '. ' + NAMES[slot] + '</h2><p class="sub">Theme ' + esc(s.theme) + ' \u00B7 ' + Math.round(s.dur) + ' second \u00B7 upload ' + TIMES[slot] + ' ke qareeb</p>';
+  const head = '<h2>' + (i + 1) + '. ' + NAMES[slot] + '</h2><p class="sub">Theme ' + esc(s.theme) + ' \u00B7 ' + Math.round(r.dur || s.dur) + ' second \u00B7 upload ' + TIMES[slot] + ' ke qareeb</p>';
   if (!r.ok || !fs.existsSync(path.join(SITE, mp4))) {
     return '<section class="card bad">' + head + '<p>Yeh reel aaj automatic check mein fail hui, is liye yahan nahi hai. GitHub ne aap ko email kiya hoga.</p><p class="err">' + esc((r.errors || []).join("; ")) + '</p></section>';
   }
@@ -52,6 +52,6 @@ fs.writeFileSync(path.join(SITE, ".nojekyll"), "");
 // short log in the repo (what was made, which themes, ok or not)
 fs.mkdirSync(path.join(ROOT, "log"), { recursive: true });
 const log = { date: plan.date, slots: {} };
-SLOT_ORDER.forEach(slot => { const s = plan.slots[slot], r = report.slots[slot] || {}; log.slots[slot] = { ok: !!r.ok, theme: s.theme, item: s.key, seconds: s.dur, errors: r.errors || [] }; });
+SLOT_ORDER.forEach(slot => { const s = plan.slots[slot], r = report.slots[slot] || {}; log.slots[slot] = { ok: !!r.ok, theme: s.theme, item: s.key, seconds: r.dur || s.dur, errors: r.errors || [] }; });
 fs.writeFileSync(path.join(ROOT, "log", plan.date + ".json"), JSON.stringify(log, null, 1) + "\n");
 console.log("Page built: " + SLOT_ORDER.filter(s => (report.slots[s] || {}).ok).length + "/4 reels ready.");

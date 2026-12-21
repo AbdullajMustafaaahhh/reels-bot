@@ -112,9 +112,9 @@ async function main() {
       let r = null, chk;
       try {
         r = await renderOne(browser, port, jobFor(slot, s), file);
-        chk = checkVideo(file, { dur: s.dur, peak: r.peak, fit: r.info.fit });
+        chk = checkVideo(file, { dur: r.info.dur, peak: r.peak, fit: r.info.fit });
       } catch (e) { chk = { ok: false, errors: ["render failed: " + (e && e.message || e)], info: {} }; }
-      report.slots[slot] = { ok: chk.ok, file: path.basename(file), theme: s.theme, kind: s.kind, key: s.key, dur: s.dur, fit: r && r.info.fit, renderSeconds: r && r.seconds, errors: chk.errors, checks: chk.info, caption: s.caption };
+      report.slots[slot] = { ok: chk.ok, file: path.basename(file), theme: s.theme, kind: s.kind, key: s.key, dur: r ? r.info.dur : s.dur, fit: r && r.info.fit, renderSeconds: r && r.seconds, errors: chk.errors, checks: chk.info, caption: s.caption };
       if (!chk.ok) { failed++; console.log("::error::" + slot + " reel FAILED the checks and will NOT be posted: " + chk.errors.join("; ")); if (fs.existsSync(file)) fs.unlinkSync(file); }
       else console.log("  OK " + slot + ": " + chk.info.probe.width + "x" + chk.info.probe.height + ", " + chk.info.probe.duration.toFixed(1) + " s, " + (chk.info.probe.bytes / 1048576).toFixed(1) + " MB, sound " + chk.info.loudness.meanDb + " dB");
       fs.writeFileSync(repPath, JSON.stringify(report, null, 1));
