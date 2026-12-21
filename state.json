@@ -1,0 +1,384 @@
+{
+ "version": 1,
+ "themeDeck": [
+  "H3",
+  "G4",
+  "D1",
+  "C1",
+  "D3",
+  "G3",
+  "E3",
+  "B4",
+  "A1",
+  "C6",
+  "B2",
+  "F2",
+  "E2",
+  "H1",
+  "E5",
+  "F3",
+  "C5",
+  "D5",
+  "H5",
+  "E4",
+  "C2",
+  "F5",
+  "G5",
+  "G1",
+  "C4",
+  "D4",
+  "F1",
+  "E1",
+  "B5",
+  "B3",
+  "C7",
+  "H4",
+  "G2",
+  "B1"
+ ],
+ "themeCycle": [
+  "D2",
+  "C3",
+  "H2",
+  "F4"
+ ],
+ "lastThemes": [
+  "D2",
+  "C3",
+  "H2",
+  "F4"
+ ],
+ "tasDeck": [
+  "b1000000-0000-4000-8000-000000000001",
+  "00000000-0000-4000-8000-000000000004",
+  "b1000000-0000-4000-8000-000000000014",
+  "b1000000-0000-4000-8000-000000000015",
+  "b1000000-0000-4000-8000-000000000006",
+  "00000000-0000-4000-8000-000000000002",
+  "00000000-0000-4000-8000-000000000003",
+  "b1000000-0000-4000-8000-000000000025",
+  "b1000000-0000-4000-8000-000000000020",
+  "b1000000-0000-4000-8000-000000000007",
+  "b1000000-0000-4000-8000-000000000004",
+  "b1000000-0000-4000-8000-000000000024",
+  "b1000000-0000-4000-8000-000000000021",
+  "b1000000-0000-4000-8000-000000000029",
+  "25d82938-f51a-4347-bc13-845d64c901dd",
+  "b1000000-0000-4000-8000-000000000013",
+  "b1000000-0000-4000-8000-000000000017",
+  "00000000-0000-4000-8000-000000000005",
+  "b1000000-0000-4000-8000-000000000012",
+  "b1000000-0000-4000-8000-000000000023",
+  "b1000000-0000-4000-8000-000000000010",
+  "b1000000-0000-4000-8000-000000000002",
+  "b1000000-0000-4000-8000-000000000005",
+  "b1000000-0000-4000-8000-000000000022",
+  "b1000000-0000-4000-8000-000000000031",
+  "b1000000-0000-4000-8000-000000000016",
+  "b1000000-0000-4000-8000-000000000009",
+  "b1000000-0000-4000-8000-000000000011",
+  "b1000000-0000-4000-8000-000000000003",
+  "b1000000-0000-4000-8000-000000000008",
+  "b1000000-0000-4000-8000-000000000027"
+ ],
+ "tasCycle": [
+  "6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b"
+ ],
+ "lastTas": "6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b",
+ "asmaNext": 3,
+ "tasCache": [
+  {
+   "id": "00000000-0000-4000-8000-000000000002",
+   "title": "SubhanAllahi wa bihamdihi, SubhanAllahil Azeem",
+   "ar": "سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ، سُبْحَانَ اللّٰهِ الْعَظِيمِ",
+   "ur": "اللہ پاک ہے اور اسی کی تعریف ہے، عظمت والا اللہ پاک ہے۔",
+   "en": "Glory be to Allah and praise is His; glory be to Allah, the Most Great.",
+   "ctx": "حدیث: دو کلمے ہیں جو زبان پر ہلکے، میزان میں بھاری اور رحمٰن کو بہت پیارے ہیں۔ (بخاری، مسلم)",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000003",
+   "title": "La hawla wa la quwwata illa billah",
+   "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ",
+   "ur": "گناہ سے بچنے کی طاقت اور نیکی کرنے کی قوت صرف اللہ کی توفیق سے ہے۔",
+   "en": "There is no power and no strength except with Allah.",
+   "ctx": "حدیث: یہ کلمہ جنت کے خزانوں میں سے ایک خزانہ ہے۔ (بخاری، مسلم)",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000004",
+   "title": "Astaghfirullah",
+   "ar": "أَسْتَغْفِرُ اللّٰهَ",
+   "ur": "میں اللہ سے بخشش مانگتا ہوں۔",
+   "en": "I seek forgiveness from Allah.",
+   "ctx": "حدیث: نبی ﷺ جب نماز سے سلام پھیرتے تو تین مرتبہ \"أَسْتَغْفِرُ اللّٰهَ\" پڑھتے۔ (مسلم)",
+   "slot": "after_prayer",
+   "weekday": null,
+   "target": 100
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000005",
+   "title": "Durood on Friday",
+   "ar": "اللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى آلِ مُحَمَّدٍ",
+   "ur": "اے اللہ! محمد ﷺ اور آلِ محمد پر رحمت نازل فرما۔",
+   "en": "O Allah, send blessings upon Muhammad and upon the family of Muhammad.",
+   "ctx": "حدیث: جمعہ کے دن مجھ پر کثرت سے درود بھیجا کرو۔ (ابو داؤد، ابن ماجہ)",
+   "slot": "weekday",
+   "weekday": 5,
+   "target": 100
+  },
+  {
+   "id": "25d82938-f51a-4347-bc13-845d64c901dd",
+   "title": "On Wednesday",
+   "ar": "اللہ اکبر",
+   "ur": "Testing",
+   "en": "Testing",
+   "ctx": "Testing",
+   "slot": "weekday",
+   "weekday": 3,
+   "target": 100
+  },
+  {
+   "id": "6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b",
+   "title": "Daily and After Every Fard Namaz",
+   "ar": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+   "ur": "اللہ، وہ زندہ جاوید ہستی ، جو تمام کائنات کو سنبھالے ہوئے ہے، اس کے سوا کوئی خدا نہیں ہے۔نہ وہ سوتا ہے ، اور نہ اسے اونگھ لگتی ہے۔ زمین اور آسمانوں میں جو کچھ ہے، اسی کا ہے۔، کون ہے جو اس کی جناب میں اس کی اجازت کے بغیر سفارش کر سکے؟ جو کچھ بندوں کے سامنے ہے اسے بھی وہ جانتا ہے او ر جو کچھ ان سے اوجھل ہے، اس سے بھی وہ واقف ہے اور اس کی معلومات میں سے کوئی چیز ان کی گرفت ادراک میں نہیں آسکتی اِلّا یہ کہ کسی چیز کا علم وہ خود ہی ان کو دینا چاہے۔ اس کی حکومت آسمانوں اور زمین پر چھائی ہوئی ہے اور ان کی نگہبانی اس کے لیے کوئی تھکا دینے والا کام نہیں ہے۔ بس وہی ایک بزرگ و برتر ذات ہے۔",
+   "en": "Allah! There is no god ˹worthy of worship˺ except Him, the Ever-Living, All-Sustaining. Neither drowsiness nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who could possibly intercede with Him without His permission? He ˹fully˺ knows what is ahead of them and what is behind them, but no one can grasp any of His knowledge—except what He wills ˹to reveal˺. His Seat encompasses the heavens and the earth, and the preservation of both does not tire Him. For He is the Most High, the Greatest.",
+   "ctx": "آیت الکرسی (سورۃ البقرہ، آیت 255) قرآن مجید کی سب سے عظیم آیات میں سے ہے، جس کے روزانہ ورد اور تلاوت کی بڑی فضیلت بیان کی گئی ہے۔\n\nاہم فضائل اور برکات\n\n• جنت کا ذریعہ: ہر فرض نماز کے بعد آیت الکرسی پڑھنے والے کے اور جنت میں داخلے کے درمیان صرف موت حائل ہوتی ہے۔\n• شیطان اور شر سے حفاظت: رات کو سونے سے پہلے پڑھنے سے رات بھر حفاظت رہتی ہے، اور جس گھر میں یہ پڑھی جائے وہاں سے شیطان دور رہتا ہے۔\n• رزق اور گھر میں برکت: باقاعدگی سے پڑھنے اور ذکر کرنے سے دل کو سکون، رزق میں برکت اور گھریلو معاملات میں خیر و عافیت ملتی ہے۔\n• توحید اور عظمت کا بیان: اس میں اللہ کی حیات، قیومیت، علم اور کائنات پر مکمل قدرت کا بیان ہے۔\n\n\nپڑھنے کے عام اوقات\n\n• ہر فرض نماز کے بعد\n• سونے سے پہلے\n• صبح و شام کے اذکار میں",
+   "slot": "after_prayer",
+   "weekday": null,
+   "target": 1
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000012",
+   "title": "Durood-e-Pak",
+   "ar": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "ur": "ﷺ  ان پر اللہ کی رحمت اور سلامتی ہو",
+   "en": "O Allah, send blessings, favour and peace upon Muhammad and his family.",
+   "ctx": "حدیث: جو مجھ پر ایک بار درود بھیجے اللہ اس پر دس رحمتیں بھیجتا ہے (مسلم ۴۰۸)۔",
+   "slot": "daily",
+   "weekday": null,
+   "target": 1000
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000010",
+   "title": "Allahumma faqqihna fid-din",
+   "ar": "اللَّهُمَّ فَقِّهْنَا فِي الدِّينِ",
+   "ur": "اے اللہ! ہمیں دین کی سمجھ عطا فرما۔",
+   "en": "O Allah, grant us understanding of the religion.",
+   "ctx": "",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000001",
+   "title": "La ilaha illa anta subhanaka inni kuntu minaz-zalimin",
+   "ar": "لَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+   "ur": "تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ظالموں میں سے ہو گیا۔",
+   "en": "There is no god but You, glory be to You; indeed I was among the wrongdoers.",
+   "ctx": "حضرت یونس علیہ السلام کی دعا (قرآن ۲۱:۸۷)۔ حدیث: جو مسلمان اس سے دعا کرے اللہ اس کی دعا قبول فرماتا ہے (ترمذی ۳۵۰۵)۔",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000002",
+   "title": "Rabbi inni lima anzalta ilayya min khayrin faqir",
+   "ar": "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+   "ur": "اے میرے رب! جو بھی بھلائی تو میری طرف اتارے، میں اس کا محتاج ہوں۔",
+   "en": "My Lord, I am in need of whatever good You send down to me.",
+   "ctx": "رزق اور بھلائی کے لیے حضرت موسیٰ علیہ السلام کی دعا (قرآن ۲۸:۲۴)۔",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000005",
+   "title": "Hasbunallahu wa ni'mal wakeel",
+   "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+   "ur": "ہمیں اللہ کافی ہے اور وہ بہترین کارساز ہے۔",
+   "en": "Allah is enough for us, and He is the best disposer of affairs.",
+   "ctx": "قرآن ۳:۱۷۳۔ حضرت ابراہیم علیہ السلام نے آگ میں ڈالے جانے کے وقت یہی کہا (بخاری ۴۵۶۳)۔",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000016",
+   "title": "Rabbana atina fid-dunya hasanatan",
+   "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+   "ur": "اے ہمارے رب! ہمیں دنیا میں بھلائی دے اور آخرت میں بھی بھلائی دے اور ہمیں آگ کے عذاب سے بچا۔",
+   "en": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
+   "ctx": "قرآن ۲:۲۰۱۔ نبی ﷺ کی سب سے زیادہ پڑھی جانے والی دعا (بخاری ۴۵۲۲)۔",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000015",
+   "title": "Ya Muqallibal quloob thabbit qalbi ala deenik",
+   "ar": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ",
+   "ur": "اے دلوں کو پھیرنے والے! میرے دل کو اپنے دین پر ثابت قدم رکھ۔",
+   "en": "O Turner of hearts, keep my heart firm upon Your religion.",
+   "ctx": "نبی ﷺ اکثر یہ دعا کرتے تھے (ترمذی ۲۱۴۰)۔",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000014",
+   "title": "Allahumma urzuqni tawbatan nasuha qablal maut",
+   "ar": "اللَّهُمَّ ارْزُقْنِي تَوْبَةً نَصُوحًا قَبْلَ الْمَوْتِ",
+   "ur": "اے اللہ! مجھے موت سے پہلے سچی توبہ نصیب فرما۔",
+   "en": "O Allah, grant me sincere repentance before death.",
+   "ctx": "سچی توبہ کی دعا۔",
+   "slot": "daily",
+   "weekday": null,
+   "target": 33
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000013",
+   "title": "Allahumma inni as'aluka husnal khatimah",
+   "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ حُسْنَ الْخَاتِمَةِ",
+   "ur": "اے اللہ! میں تجھ سے اچھے انجام کا سوال کرتا ہوں۔",
+   "en": "O Allah, I ask You for a good ending.",
+   "ctx": "اچھے خاتمے کی دعا۔",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000011",
+   "title": "Allahummaghfir li",
+   "ar": "اللَّهُمَّ اغْفِرْ لِي",
+   "ur": "اے اللہ! مجھے بخش دے۔",
+   "en": "O Allah, forgive me.",
+   "ctx": "مختصر استغفار کی دعا",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000009",
+   "title": "Rabbi hab li hukman wa alhiqni bis-salihin",
+   "ar": "رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+   "ur": "اے میرے رب! مجھے صحیح فیصلہ عطا فرما اور مجھے نیک لوگوں کے ساتھ ملا دے۔",
+   "en": "My Lord, grant me wisdom and join me with the righteous.",
+   "ctx": "حضرت ابراہیم علیہ السلام کی دعا (قرآن ۲۶:۸۳)۔",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000006",
+   "title": "Astaghfirullahal Azim",
+   "ar": "أَسْتَغْفِرُ اللَّهَ",
+   "ur": "میں اللہ سے بخشش مانگتا ہوں۔",
+   "en": "I seek forgiveness from Allah.",
+   "ctx": "نبی ﷺ دن میں سو بار توبہ کیا کرتے تھے (مسلم ۲۷۰۲)۔",
+   "slot": "daily",
+   "weekday": null,
+   "target": 1000
+  }
+ ],
+ "days": {
+  "2026-12-21": {
+   "date": "2026-12-21",
+   "themes": [
+    "D2",
+    "C3",
+    "H2",
+    "F4"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "D2",
+     "key": "ayah:41:34",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "وَلَا تَسۡتَوِي ٱلۡحَسَنَةُ وَلَا ٱلسَّيِّئَةُۚ ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ",
+      "ur": "اور اے نبیؐ، نیکی اور بدی یکساں نہیں ہیں تم بدی کو اُس نیکی سے دفع کرو جو بہترین ہو تم دیکھو گے کہ تمہارے ساتھ جس کی عداوت پڑی ہوئی تھی وہ جگری دوست بن گیا ہے",
+      "en": "And not equal are the good deed and the bad. Repel [evil] by that [deed] which is better; and thereupon the one whom between you and him is enmity [will become] as though he was a devoted friend",
+      "ref": "Fussilat (41:34)"
+     },
+     "dur": 13,
+     "caption": "Ayat of the Day 🌙\n\nوَلَا تَسۡتَوِي ٱلۡحَسَنَةُ وَلَا ٱلسَّيِّئَةُۚ ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ\n\nاور اے نبیؐ، نیکی اور بدی یکساں نہیں ہیں تم بدی کو اُس نیکی سے دفع کرو جو بہترین ہو تم دیکھو گے کہ تمہارے ساتھ جس کی عداوت پڑی ہوئی تھی وہ جگری دوست بن گیا ہے\n\nAnd not equal are the good deed and the bad. Repel [evil] by that [deed] which is better; and thereupon the one whom between you and him is enmity [will become] as though he was a devoted friend\n\n— Fussilat (41:34)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "C3",
+     "key": "hadith:19",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَٰنُ، ارْحَمُوا مَنْ فِي الْأَرْضِ يَرْحَمْكُمْ مَنْ فِي السَّمَاءِ",
+      "ur": "رحم کرنے والوں پر رحمٰن رحم فرماتا ہے۔ زمین والوں پر رحم کرو، آسمان والا تم پر رحم کرے گا۔",
+      "en": "The merciful are shown mercy by the Most Merciful. Be merciful to those on earth and the One in heaven will be merciful to you.",
+      "ref": "Sunan Abu Dawud · Hadith 4941"
+     },
+     "dur": 11,
+     "caption": "Hadees of the Day 🌙\n\nالرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَٰنُ، ارْحَمُوا مَنْ فِي الْأَرْضِ يَرْحَمْكُمْ مَنْ فِي السَّمَاءِ\n\nرحم کرنے والوں پر رحمٰن رحم فرماتا ہے۔ زمین والوں پر رحم کرو، آسمان والا تم پر رحم کرے گا۔\n\nThe merciful are shown mercy by the Most Merciful. Be merciful to those on earth and the One in heaven will be merciful to you.\n\n— Sunan Abu Dawud · Hadith 4941\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "H2",
+     "key": "tasbeeh:6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b",
+     "t": {
+      "id": "6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b",
+      "title": "Daily and After Every Fard Namaz",
+      "ar": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+      "ur": "اللہ، وہ زندہ جاوید ہستی ، جو تمام کائنات کو سنبھالے ہوئے ہے، اس کے سوا کوئی خدا نہیں ہے۔نہ وہ سوتا ہے ، اور نہ اسے اونگھ لگتی ہے۔ زمین اور آسمانوں میں جو کچھ ہے، اسی کا ہے۔، کون ہے جو اس کی جناب میں اس کی اجازت کے بغیر سفارش کر سکے؟ جو کچھ بندوں کے سامنے ہے اسے بھی وہ جانتا ہے او ر جو کچھ ان سے اوجھل ہے، اس سے بھی وہ واقف ہے اور اس کی معلومات میں سے کوئی چیز ان کی گرفت ادراک میں نہیں آسکتی اِلّا یہ کہ کسی چیز کا علم وہ خود ہی ان کو دینا چاہے۔ اس کی حکومت آسمانوں اور زمین پر چھائی ہوئی ہے اور ان کی نگہبانی اس کے لیے کوئی تھکا دینے والا کام نہیں ہے۔ بس وہی ایک بزرگ و برتر ذات ہے۔",
+      "en": "Allah! There is no god ˹worthy of worship˺ except Him, the Ever-Living, All-Sustaining. Neither drowsiness nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who could possibly intercede with Him without His permission? He ˹fully˺ knows what is ahead of them and what is behind them, but no one can grasp any of His knowledge—except what He wills ˹to reveal˺. His Seat encompasses the heavens and the earth, and the preservation of both does not tire Him. For He is the Most High, the Greatest.",
+      "target": 1
+     },
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 1,
+      "step": 1,
+      "dur": 5.75
+     },
+     "dur": 5.75,
+     "caption": "Tasbeeh of the day 🌙\n\nDaily and After Every Fard Namaz · 1x\n\nٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ\n\nاللہ، وہ زندہ جاوید ہستی ، جو تمام کائنات کو سنبھالے ہوئے ہے، اس کے سوا کوئی خدا نہیں ہے۔نہ وہ سوتا ہے ، اور نہ اسے اونگھ لگتی ہے۔ زمین اور آسمانوں میں جو کچھ ہے، اسی کا ہے۔، کون ہے جو اس کی جناب میں اس کی اجازت کے بغیر سفارش کر سکے؟ جو کچھ بندوں کے سامنے ہے اسے بھی وہ جانتا ہے او ر جو کچھ ان سے اوجھل ہے، اس سے بھی وہ واقف ہے اور اس کی معلومات میں سے کوئی چیز ان کی گرفت ادراک میں نہیں آسکتی اِلّا یہ کہ کسی چیز کا علم وہ خود ہی ان کو دینا چاہے۔ اس کی حکومت آسمانوں اور زمین پر چھائی ہوئی ہے اور ان کی نگہبانی اس کے لیے کوئی تھکا دینے والا کام نہیں ہے۔ بس وہی ایک بزرگ و برتر ذات ہے۔\n\nAllah! There is no god ˹worthy of worship˺ except Him, the Ever-Living, All-Sustaining. Neither drowsiness nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who could possibly intercede with Him without His permission? He ˹fully˺ knows what is ahead of them and what is behind them, but no one can grasp any of His knowledge—except what He wills ˹to reveal˺. His Seat encompasses the heavens and the earth, and the preservation of both does not tire Him. For He is the Most High, the Greatest.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "F4",
+     "key": "asma:1-2-3",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 1,
+        "a": "اَللّٰهُ",
+        "e": "Allah",
+        "u": "اللہ، ذاتِ باری تعالیٰ کا ذاتی نام"
+       },
+       {
+        "n": 2,
+        "a": "الرَّحْمٰنُ",
+        "e": "Ar-Rahman",
+        "u": "بے حد مہربان"
+       },
+       {
+        "n": 3,
+        "a": "الرَّحِيْمُ",
+        "e": "Ar-Raheem",
+        "u": "نہایت رحم کرنے والا"
+       }
+      ],
+      "ref": "Asma-ul-Husna 1, 2, 3 / 99"
+     },
+     "dur": 10,
+     "caption": "Allah ke 3 naam 🌙\n\n1. اَللّٰهُ  —  Allah\nاللہ، ذاتِ باری تعالیٰ کا ذاتی نام\n\n2. الرَّحْمٰنُ  —  Ar-Rahman\nبے حد مہربان\n\n3. الرَّحِيْمُ  —  Ar-Raheem\nنہایت رحم کرنے والا\n\n— Asma-ul-Husna 1, 2, 3 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  }
+ }
+}
