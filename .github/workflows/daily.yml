@@ -1,0 +1,93 @@
+# Every morning: pick today's 4 reels, render them with the app's own code, check them,
+# and publish them on https://abdullajmustafaaahhh.github.io/reels-bot/ (download + caption copy).
+# If anything fails, this run turns red and GitHub emails the repo owner.
+name: Daily reels
+
+on:
+  schedule:
+    - cron: "15 0 * * *"      # 00:15 UTC = 05:15 Pakistan time (GitHub can start a few minutes late)
+  workflow_dispatch: {}        # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write              # save state.json + log, and publish the gh-pages branch
+
+concurrency:
+  group: daily-reels
+  cancel-in-progress: false
+
+jobs:
+  reels:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Get the bot
+        uses: actions/checkout@v4
+
+      - name: Get the app (public, read only)
+        uses: actions/checkout@v4
+        with:
+          repository: abdullajmustafaaahhh/qaza-salah
+          path: app
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install Chromium, ffmpeg and fonts
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-urw-base35
+          # the app uses "Georgia" for English text; Linux has no Georgia, so use the closest free serif (C059)
+          mkdir -p ~/.config/fontconfig
+          printf '<?xml version="1.0"?>\n<!DOCTYPE fontconfig SYSTEM "fonts.dtd">\n<fontconfig><alias binding="same"><family>Georgia</family><prefer><family>C059</family></prefer></alias></fontconfig>\n' > ~/.config/fontconfig/fonts.conf
+          fc-cache -f >/dev/null
+          fc-match Georgia
+
+      - name: Pick today's reels
+        run: node scripts/plan.js --app app
+
+      - name: Render and check the reels
+        id: render
+        run: node scripts/render.js --app app || echo "failed=1" >> "$GITHUB_OUTPUT"
+
+      - name: Build the phone page
+        run: node scripts/site.js
+
+      - name: Publish today's files (gh-pages branch, replaced every day so the repo never grows)
+        run: |
+          cd out/site
+          rm -f report.json *.wav *.part.mp4
+          git init -q -b gh-pages
+          git config user.name "reels-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Reels for $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
+          ls -la
+
+      - name: Save state and log (this daily commit also keeps the schedule active)
+        run: |
+          git config user.name "reels-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json log/
+          git diff --cached --quiet || git commit -q -m "State and log for $(date -u +%F)"
+          git push -q
+
+      - name: Wait until the page is online
+        run: |
+          D=$(node -p "require('./out/plan.json').date")
+          for i in $(seq 1 30); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "https://abdullajmustafaaahhh.github.io/reels-bot/$D-ayat.txt" || true)
+            if [ "$code" = "200" ]; then echo "Page is online: https://abdullajmustafaaahhh.github.io/reels-bot/"; exit 0; fi
+            sleep 20
+          done
+          echo "::warning::Page not online yet after 10 minutes (GitHub Pages may be slow)."
+
+      - name: Report failed reels
+        if: steps.render.outputs.failed == '1'
+        run: |
+          echo "::error::One or more reels failed the automatic checks and were NOT published. See the 'Render and check' step above."
+          exit 1
