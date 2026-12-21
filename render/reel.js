@@ -109,15 +109,18 @@
     const ws = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
     ws(0, "RIFF"); v.setUint32(4, 36 + n * 4, true); ws(8, "WAVE"); ws(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 2, true);
     v.setUint32(24, SR, true); v.setUint32(28, SR * 4, true); v.setUint16(32, 4, true); v.setUint16(34, 16, true); ws(36, "data"); v.setUint32(40, n * 4, true);
+    // some theme sounds peak a little above 1.0: lower the WHOLE track just enough (no clipping, same sound)
+    let raw = 0; for (let i = 0; i < n; i++) raw = Math.max(raw, Math.abs(L[i]), Math.abs(Rr[i]));
+    const gain = raw > .97 ? .97 / raw : 1;
     let o = 44, peak = 0;
     for (let i = 0; i < n; i++) {
-      const a = Math.max(-1, Math.min(1, L[i])), b = Math.max(-1, Math.min(1, Rr[i]));
-      peak = Math.max(peak, Math.abs(L[i]), Math.abs(Rr[i]));
-      v.setInt16(o, a * 32767, true); v.setInt16(o + 2, b * 32767, true); o += 4;
+      const x = L[i] * gain, y = Rr[i] * gain;
+      peak = Math.max(peak, Math.abs(x), Math.abs(y));
+      v.setInt16(o, Math.max(-1, Math.min(1, x)) * 32767, true); v.setInt16(o + 2, Math.max(-1, Math.min(1, y)) * 32767, true); o += 4;
     }
     const u8 = new Uint8Array(ab); let s = ""; const CH = 0x8000;
     for (let i = 0; i < u8.length; i += CH) s += String.fromCharCode.apply(null, u8.subarray(i, i + CH));
-    return { wav: btoa(s), peak };
+    return { wav: btoa(s), peak, rawPeak: raw, gain };
   }
 
   window.R = { init, frames, audio };
