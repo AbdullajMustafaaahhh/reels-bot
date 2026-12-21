@@ -16,13 +16,11 @@
    "errors": []
   },
   "tasbeeh": {
-   "ok": false,
+   "ok": true,
    "theme": "H2",
    "item": "tasbeeh:6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b",
    "seconds": 5.75,
-   "errors": [
-    "audio clips (peak 1.07 > 1.0)"
-   ]
+   "errors": []
   },
   "asma": {
    "ok": true,
