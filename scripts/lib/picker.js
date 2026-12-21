@@ -87,46 +87,62 @@ const TAGS = {
 };
 
 // ---- the whole day ----
-// ctx = { themes:[{id,step,snd,label}], ayahList, hadithList, asma, tasPool, fatimaId }
-function planDay(stateIn, key, ctx) {
-  const st = JSON.parse(JSON.stringify(stateIn || emptyState()));
-  if (st.days && st.days[key]) return { day: st.days[key], state: st, reused: true };
-  const r = rng(seedOf("sirat-reels|" + key));
+const PLAN_V = 2;                 // bump when the reel layout/timing changes: an already planned day is rebuilt with the SAME picks
+const REEL_SEC = 30;              // Ayat, Hadees, Asma and tasbeeh under 100: 30 second reels
+const MAX_COUNT = 100;            // a tasbeeh of 1000 is counted to 100 in the reel (the app keeps 1000)
 
-  const th = takeThemes(st, ctx.themes.map(t => t.id), 4, r);
-  st.themeDeck = th.deck; st.themeCycle = th.cycle; st.lastThemes = th.out;
-  const themeOf = id => ctx.themes.find(t => t.id === id);
-  const slots = {};
-
+function buildSlots(key, themes, tas, names, ctx) {
+  const slots = {}, themeOf = id => ctx.themes.find(t => t.id === id);
   const ay = ofDay(ctx.ayahList, key);
   if (!ay) throw new Error("ayah-of-day.json is empty");
   const dA = { tag: "Ayat of the Day", ar: ay.ar, ur: ay.ur, en: ay.en, ref: ay.n + " (" + ay.r + ")" };
-  slots.ayat = { kind: "quote", theme: th.out[0], key: "ayah:" + ay.r, d: dA, dur: quoteDur(dA),
+  slots.ayat = { kind: "quote", theme: themes[0], key: "ayah:" + ay.r, d: dA, dur: REEL_SEC, heading: dA.tag,
     caption: fitCaption([dA.tag + " \uD83C\uDF19", "", dA.ar, "", dA.ur, "", dA.en, "", "\u2014 " + dA.ref], TAGS.ayat) };
 
   const hd = ofDay(ctx.hadithList, key);
   if (!hd) throw new Error("hadith.json is empty");
   const dH = { tag: "Hadees of the Day", ar: hd.ar || "", ur: hd.ur, en: hd.en, ref: hd.src + " \u00B7 Hadith " + hd.num };
-  slots.hadees = { kind: "quote", theme: th.out[1], key: "hadith:" + hd.id, d: dH, dur: quoteDur(dH),
+  slots.hadees = { kind: "quote", theme: themes[1], key: "hadith:" + hd.id, d: dH, dur: REEL_SEC, heading: dH.tag,
     caption: fitCaption([dH.tag + " \uD83C\uDF19", "", dH.ar, "", dH.ur, "", dH.en, "", "\u2014 " + dH.ref], TAGS.hadees) };
 
+  const target = Math.min(MAX_COUNT, tas.target);
+  const t = { id: tas.id, title: tas.title, ar: tas.ar, ur: tas.ur, en: tas.en, target, appTarget: tas.target };
+  const T = tasTimes(t, themeOf(themes[2]));
+  slots.tasbeeh = { kind: "tasbeeh", theme: themes[2], key: "tasbeeh:" + t.id, t, heading: "Tasbeeh of the Day",
+    isFatima: t.id === ctx.fatimaId && tas.target === 100, times: T, fixedSec: target < MAX_COUNT ? REEL_SEC : 0,
+    dur: target < MAX_COUNT ? REEL_SEC : +(5 + T.dur).toFixed(2),          // the renderer decides the exact length
+    caption: fitCaption(["Tasbeeh of the Day \uD83C\uDF19", "", t.title + " \u00B7 " + target + "x", "", t.ar, "", t.ur || "", "", t.en || ""], TAGS.tasbeeh) };
+
+  const dN = { tag: "Allah ke 3 naam", names, ref: "Asma-ul-Husna " + names.map(x => x.n).join(", ") + " / " + ctx.asma.length };
+  slots.asma = { kind: "asma", theme: themes[3], key: "asma:" + names.map(x => x.n).join("-"), d: dN, dur: REEL_SEC,
+    heading: "Allah ke 3 Naam", sub: "\u0627\u0644\u0644\u06C1 \u062A\u0639\u0627\u0644\u06CC\u0670 \u06A9\u06D2 \u06CC\u06C1 3 \u0646\u0627\u0645 100 \u0628\u0627\u0631 \u067E\u0691\u06BE\u06CC\u06BA",
+    caption: fitCaption(["Allah ke 3 naam \uD83C\uDF19", "Allah ke ye 3 naam 100 baar parhein.", "", ...names.flatMap(x => [x.n + ". " + x.a + "  \u2014  " + x.e, x.u, ""]), "\u2014 " + dN.ref], TAGS.asma) };
+  return slots;
+}
+
+// ctx = { themes:[{id,step,snd,label}], ayahList, hadithList, asma, tasPool, fatimaId }
+function planDay(stateIn, key, ctx) {
+  const st = JSON.parse(JSON.stringify(stateIn || emptyState()));
+  const old = st.days && st.days[key];
+  if (old && old.v === PLAN_V) return { day: old, state: st, reused: true };
+  if (old) {
+    // same day planned with an older layout: keep the same picks, only rebuild the reels' settings
+    const o = old.slots, tas = ctx.tasPool.find(x => x.id === o.tasbeeh.t.id) || Object.assign({}, o.tasbeeh.t, { target: o.tasbeeh.t.appTarget || o.tasbeeh.t.target });
+    const day = { date: key, v: PLAN_V, themes: old.themes, slots: buildSlots(key, old.themes, tas, o.asma.d.names, ctx), posted: old.posted || {} };
+    st.days[key] = day;
+    return { day, state: st, reused: true };
+  }
+  const r = rng(seedOf("sirat-reels|" + key));
+  const th = takeThemes(st, ctx.themes.map(t => t.id), 4, r);
+  st.themeDeck = th.deck; st.themeCycle = th.cycle; st.lastThemes = th.out;
   if (!ctx.tasPool.length) throw new Error("tasbeeh list is empty");
   const tk = takeTasbeeh(st, ctx.tasPool, r);
   st.tasDeck = tk.deck; st.tasCycle = tk.cycle; st.lastTas = tk.item.id;
-  const t = tk.item, T = tasTimes(t, themeOf(th.out[2]));
-  slots.tasbeeh = { kind: "tasbeeh", theme: th.out[2], key: "tasbeeh:" + t.id, t: { id: t.id, title: t.title, ar: t.ar, ur: t.ur, en: t.en, target: t.target },
-    isFatima: t.id === ctx.fatimaId && t.target === 100, times: T, dur: T.dur,
-    caption: fitCaption(["Tasbeeh of the day \uD83C\uDF19", "", t.title + " \u00B7 " + t.target + "x", "", t.ar, "", t.ur || "", "", t.en || ""], TAGS.tasbeeh) };
-
   const n = ctx.asma.length, i0 = ((st.asmaNext || 0) % n + n) % n, names = [];
   for (let k = 0; k < 3; k++) { const i = (i0 + k) % n, x = ctx.asma[i]; names.push({ n: i + 1, a: x.a, e: x.e, u: x.u }); }
   st.asmaNext = (i0 + 3) % n;
-  const dN = { tag: "Allah ke 3 naam", names, ref: "Asma-ul-Husna " + names.map(x => x.n).join(", ") + " / " + n };
-  slots.asma = { kind: "asma", theme: th.out[3], key: "asma:" + names.map(x => x.n).join("-"), d: dN,
-    dur: quoteDur({ ar: names.map(x => x.a).join(" "), ur: names.map(x => x.u).join(" "), en: names.map(x => x.e).join(" ") }),
-    caption: fitCaption(["Allah ke 3 naam \uD83C\uDF19", "", ...names.flatMap(x => [x.n + ". " + x.a + "  \u2014  " + x.e, x.u, ""]), "\u2014 " + dN.ref], TAGS.asma) };
 
-  const day = { date: key, themes: th.out, slots, posted: {} };
+  const day = { date: key, v: PLAN_V, themes: th.out, slots: buildSlots(key, th.out, tk.item, names, ctx), posted: {} };
   st.days[key] = day;
   // keep only the last 21 days in the file
   Object.keys(st.days).sort().slice(0, -21).forEach(k => { delete st.days[k]; });

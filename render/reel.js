@@ -68,6 +68,18 @@
     return out + " \u2026";
   }
 
+  // heading at the top of the picture ("Ayat of the Day" ...), with an optional Urdu line under it
+  function drawHeading(ctx, text, sub) {
+    if (!text) return;
+    const W = A.SW;
+    ctx.save(); ctx.textAlign = "center"; ctx.textBaseline = "alphabetic"; ctx.shadowColor = "rgba(0,0,0,.7)"; ctx.shadowBlur = 12;
+    ctx.direction = "ltr"; ctx.fillStyle = "#f6e3a1"; ctx.font = "700 68px Georgia, serif";
+    ctx.fillText(text, W / 2, sub ? 150 : 250);
+    ctx.fillStyle = "rgba(246,227,161,.75)"; ctx.fillRect(W / 2 - 90, sub ? 176 : 278, 180, 3);
+    if (sub) { ctx.direction = "rtl"; ctx.fillStyle = "#ffffff"; ctx.font = "400 46px NastaliqLocal, serif"; ctx.fillText(sub, W / 2, 262); }
+    ctx.restore();
+  }
+
   async function init(job) {
     S.job = job;
     await Promise.all([document.fonts.load("700 60px AmiriLocal"), document.fonts.load("400 40px AmiriLocal"), document.fonts.load("400 40px NastaliqLocal")]);
@@ -80,39 +92,45 @@
     const ctx = S.ctx, th = S.th, dur = job.dur;
     S.dur = dur; S.N = Math.round(dur * FPS);
     let fit;
+    const head = el => drawHeading(ctx, job.heading, job.sub);
     if (job.kind === "quote") {
       const d = job.d, plan = A.shPlan(ctx, d); fit = quoteFit(ctx, plan);
-      // exactly makeQuoteReel() in app.js
-      S.frame = el => { A.shThemeBg(ctx, th, S.logo, el); const a = clamp01((el - .5) / 1.2) * clamp01((dur - el) / .7); if (a > 0) A.shDrawText(ctx, plan, d, a); };
+      // makeQuoteReel() in app.js + a heading on top ("Ayat of the Day" ...)
+      S.frame = el => { A.shThemeBg(ctx, th, S.logo, el); head(el); const a = clamp01((el - .5) / 1.2) * clamp01((dur - el) / .7); if (a > 0) A.shDrawText(ctx, plan, d, a); };
       S.mix = off => { if (th.snd === "tally") TasThemes.amb(off, off.destination, 0, dur, "wind", 1); else th.pad(off, off.destination, 0, dur, 1); };
     } else if (job.kind === "asma") {
       const d = job.d, plan = asmaPlan(ctx, d);
       fit = { fontPx: plan.a, height: Math.round(plan.tot), maxHeight: PANEL_H, maxLine: Math.round(plan.maxLine), maxWidth: MAXW, ok: plan.tot <= PANEL_H && plan.maxLine <= MAXW + 2 };
-      S.frame = el => { A.shThemeBg(ctx, th, S.logo, el); const a = clamp01((el - .5) / 1.2) * clamp01((dur - el) / .7); if (a > 0) asmaDraw(ctx, plan, d, a); };
+      S.frame = el => { A.shThemeBg(ctx, th, S.logo, el); head(el); const a = clamp01((el - .5) / 1.2) * clamp01((dur - el) / .7); if (a > 0) asmaDraw(ctx, plan, d, a); };
       S.mix = off => { if (th.snd === "tally") TasThemes.amb(off, off.destination, 0, dur, "wind", 1); else th.pad(off, off.destination, 0, dur, 1); };
     } else if (job.kind === "tasbeeh") {
-      // exactly makeTasVideo() + encodeTasVideo() in app.js
-      const t0 = job.t, T = job.times, taps = [];
-      for (let k = 0; k < t0.target; k++) taps.push(A.VLEAD + Math.floor(k / T.per) * T.step);
-      const V = { taps, th };
-      // Each theme has a small text box (some only one line). A long tasbeeh (e.g. Ayat ul Kursi) does not fit there, so:
-      // first an intro with the FULL text in the app's quote panel, then the counter with only the first words + "…".
+      // 1) a title card: heading "Tasbeeh of the Day" + the full text in the app's quote panel
+      // 2) the counter, exactly like makeTasVideo() in app.js. A long text (e.g. Ayat ul Kursi) does not fit a theme's small
+      //    text box (some only one line), so the counter then shows only the first words + "…" (the card showed it all).
+      const t0 = job.t, T0 = job.times;
       const lim = textLimit(th.mod);
       ctx.direction = "rtl"; ctx.font = "700 44px AmiriLocal, serif";
       const arW = ctx.measureText(t0.ar || "").width;
       const long = !job.isFatima && (arW > lim || (t0.en || "").length > 110);
-      let t = t0, L = 0;
-      if (long) {
-        const d = { ar: t0.ar, ur: t0.ur || "", en: t0.en || "", ref: t0.title + " \u00B7 " + t0.target + "x" };
-        const plan = A.shPlan(ctx, d); fit = Object.assign(quoteFit(ctx, plan), { intro: true, arWidth44: Math.round(arW), boxLimit44: lim });
-        L = Math.round(Math.min(25, Math.max(10, 8 + ((d.ar.length + d.ur.length * .4 + d.en.length * .5) / 60))));   // long text: up to 25 s to read
-        t = Object.assign({}, t0, { ar: arW > lim ? shortAr(ctx, t0.ar, Math.min(lim, 600)) : t0.ar, en: "" });
-        S.introFrame = el => { A.shThemeBg(ctx, th, S.logo, el); const a = clamp01((el - .5) / 1.2) * clamp01((L - el) / .7); if (a > 0) A.shDrawText(ctx, plan, d, a); };
-      } else fit = { ok: true, intro: false, arWidth44: Math.round(arW), boxLimit44: lim };
+      const d = { ar: t0.ar, ur: t0.ur || "", en: t0.en || "", ref: t0.title + " \u00B7 " + t0.target + "x" };
+      const plan = A.shPlan(ctx, d);
+      let L = long ? Math.round(Math.min(25, Math.max(10, 8 + ((d.ar.length + d.ur.length * .4 + d.en.length * .5) / 60)))) : 5;
+      let T = T0;
+      if (job.fixedSec) {
+        // under 100 counts: the whole reel is fixedSec (30 s); the counting speed is set to fill it
+        L = Math.max(4, Math.min(L, job.fixedSec - A.VLEAD - A.VEND - T0.steps * .6));
+        const step = (job.fixedSec - L - A.VLEAD - A.VEND) / T0.steps;
+        T = { per: T0.per, steps: T0.steps, step, dur: +(job.fixedSec - L).toFixed(3) };
+      }
+      const taps = []; for (let k = 0; k < t0.target; k++) taps.push(A.VLEAD + Math.floor(k / T.per) * T.step);
+      const V = { taps, th };
+      const t = long ? Object.assign({}, t0, { ar: arW > lim ? shortAr(ctx, t0.ar, Math.min(lim, 600)) : t0.ar, en: "" }) : t0;
+      fit = Object.assign(quoteFit(ctx, plan), { intro: L, shortened: long, arWidth44: Math.round(arW), boxLimit44: lim, stepSec: +T.step.toFixed(3) });
+      const introFrame = el => { A.shThemeBg(ctx, th, S.logo, el); head(el); const a = clamp01((el - .4) / .8) * clamp01((L - el) / .6); if (a > 0) A.shDrawText(ctx, plan, d, a); };
       S.dur = +(L + T.dur).toFixed(3); S.N = Math.round(S.dur * FPS);
-      S.frame = el => { if (el < L) S.introFrame(el); else A.vidFrame(ctx, V, t, el - L, T, job.isFatima); };
+      S.frame = el => { if (el < L) introFrame(el); else A.vidFrame(ctx, V, t, el - L, T, job.isFatima); };
       S.mix = off => {
-        if (L) { if (th.snd === "tally") TasThemes.amb(off, off.destination, 0, L, "wind", 1); else th.pad(off, off.destination, 0, L, 1); }
+        if (th.snd === "tally") TasThemes.amb(off, off.destination, 0, L, "wind", 1); else th.pad(off, off.destination, 0, L, 1);
         th.pad(off, off.destination, L, T.dur, 1);
         for (let s = 0; s < T.steps; s++) th.click(off, off.destination, L + A.VLEAD + s * T.step + (th.delay || 0), 1, s % 3);
       };

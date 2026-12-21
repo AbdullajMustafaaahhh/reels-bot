@@ -8,6 +8,15 @@ Har roz subah taqreeban **5:15 baje (Pakistan time)** GitHub khud 4 reels banata
 3. **Tasbeeh of the Day** (poori counter wali reel; sab tasbeeh baari baari, koi repeat nahi jab tak sab na ho jayein)
 4. **Allah ke 3 naam** (roz 3 naam, 33 din mein 99 poore)
 
+Har reel ke upar heading hoti hai ("Ayat of the Day", "Hadees of the Day", "Tasbeeh of the Day", "Allah ke 3 Naam" + "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں").
+
+Reels ki lambai:
+- Ayat, Hadees aur Asma: 30 second.
+- 100 se kam ginti wali tasbeeh: 30 second.
+- 100 wali tasbeeh: ~1.5 se 2 minute.
+- 1000 wali tasbeeh: reel mein sirf 100 tak ginti hoti hai (app mein 1000 hi rehti hai).
+- Har tasbeeh reel shuru mein poora text (Arabic, Urdu, English) dikhati hai. Bahut lamba text (jaise Ayat ul Kursi) 25 second tak dikhta hai, phir counter mein sirf shuru ke alfaaz + "…" aate hain.
+
 Har din ki 4 reels ke 4 alag themes hote hain. Koi theme tab tak dobara nahi aata jab tak 38 ke 38 use na ho jayein.
 
 ## Roz ka kaam (2-3 minute)

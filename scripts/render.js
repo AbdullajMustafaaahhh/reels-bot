@@ -50,8 +50,8 @@ function serve(appDir) {
 }
 
 function jobFor(slot, s) {
-  const j = { slot, kind: s.kind, theme: s.theme, dur: s.dur };
-  if (s.kind === "tasbeeh") Object.assign(j, { t: s.t, times: s.times, isFatima: s.isFatima });
+  const j = { slot, kind: s.kind, theme: s.theme, dur: s.dur, heading: s.heading, sub: s.sub };
+  if (s.kind === "tasbeeh") Object.assign(j, { t: s.t, times: s.times, isFatima: s.isFatima, fixedSec: s.fixedSec });
   else j.d = s.d;
   return j;
 }
