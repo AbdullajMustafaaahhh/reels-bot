@@ -68,14 +68,18 @@
     return out + " \u2026";
   }
 
+  const HEAD_Y = { C: [540, 64], D: [600, 58], F: [172, 58] };
   // heading at the top of the picture ("Ayat of the Day" ...), with an optional Urdu line under it
   function drawHeading(ctx, text, sub) {
     if (!text) return;
     const W = A.SW;
     ctx.save(); ctx.textAlign = "center"; ctx.textBaseline = "alphabetic"; ctx.shadowColor = "rgba(0,0,0,.7)"; ctx.shadowBlur = 12;
-    ctx.direction = "ltr"; ctx.fillStyle = "#f6e3a1"; ctx.font = "700 68px Georgia, serif";
-    ctx.fillText(text, W / 2, sub ? 150 : 250);
-    ctx.fillStyle = "rgba(246,227,161,.75)"; ctx.fillRect(W / 2 - 90, sub ? 176 : 278, 180, 3);
+    // tasbeeh themes whose own text sits in the top area: put the heading in the free gap instead (never over their text)
+    const hy = (S.job && S.job.kind === "tasbeeh" && S.th && HEAD_Y[S.th.id[0]]) || null;
+    const y = sub ? 150 : (hy ? hy[0] : 250), fpx = hy ? hy[1] : 68;
+    ctx.direction = "ltr"; ctx.fillStyle = "#f6e3a1"; ctx.font = "700 " + fpx + "px Georgia, serif";
+    ctx.fillText(text, W / 2, y);
+    ctx.fillStyle = "rgba(246,227,161,.75)"; ctx.fillRect(W / 2 - 90, y + 28, 180, 3);
     if (sub) { ctx.direction = "rtl"; ctx.fillStyle = "#ffffff"; ctx.font = "400 46px NastaliqLocal, serif"; ctx.fillText(sub, W / 2, 262); }
     ctx.restore();
   }
@@ -126,11 +130,12 @@
       const V = { taps, th };
       const t = long ? Object.assign({}, t0, { ar: arW > lim ? shortAr(ctx, t0.ar, Math.min(lim, 600)) : t0.ar, en: "" }) : t0;
       fit = Object.assign(quoteFit(ctx, plan), { intro: L, shortened: long, arWidth44: Math.round(arW), boxLimit44: lim, stepSec: +T.step.toFixed(3) });
+      if (job.noIntro) L = 0;      // all tasbeeh except Ayat ul Kursi: no title card, straight into the animated counter
       const introFrame = el => { A.shThemeBg(ctx, th, S.logo, el); head(el); const a = clamp01((el - .4) / .8) * clamp01((L - el) / .6); if (a > 0) A.shDrawText(ctx, plan, d, a); };
       S.dur = +(L + T.dur).toFixed(3); S.N = Math.round(S.dur * FPS);
-      S.frame = el => { if (el < L) introFrame(el); else A.vidFrame(ctx, V, t, el - L, T, job.isFatima); };
+      S.frame = el => { if (el < L) introFrame(el); else { A.vidFrame(ctx, V, t, el - L, T, job.isFatima); head(el); } };
       S.mix = off => {
-        if (th.snd === "tally") TasThemes.amb(off, off.destination, 0, L, "wind", 1); else th.pad(off, off.destination, 0, L, 1);
+        if (L > 0) { if (th.snd === "tally") TasThemes.amb(off, off.destination, 0, L, "wind", 1); else th.pad(off, off.destination, 0, L, 1); }
         th.pad(off, off.destination, L, T.dur, 1);
         for (let s = 0; s < T.steps; s++) th.click(off, off.destination, L + A.VLEAD + s * T.step + (th.delay || 0), 1, s % 3);
       };

@@ -54,3 +54,8 @@ App ki `th-registry.js` mein naya theme add karein. Bot agle din use khud deck m
 - GitHub 60 din tak repo mein koi activity na ho to scheduled kaam band kar deta hai. Bot roz `state.json` save karta hai, is liye yeh khud active rehta hai.
 - Repo mein koi password ya secret nahi hai, aur is tareeqe mein kisi secret ki zaroorat bhi nahi.
 - Agar baad mein aap naya Facebook account bana lein to Instagram par khud post karne wala hissa bhi lagaya ja sakta hai.
+
+
+## Tasbeeh video (updated 22 Dec 2026)
+- Heading on top: only "Tasbeeh of the Day". Then the app's own animated theme (Arabic, counter, beads) - no intro card.
+- Every tasbeeh video counts to 100 (about 1.5-2 min). Only Ayat ul Kursi keeps its own count + a title card.

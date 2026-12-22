@@ -87,7 +87,7 @@ const TAGS = {
 };
 
 // ---- the whole day ----
-const PLAN_V = 2;                 // bump when the reel layout/timing changes: an already planned day is rebuilt with the SAME picks
+const PLAN_V = 3;                 // bump when the reel layout/timing changes: an already planned day is rebuilt with the SAME picks
 const REEL_SEC = 30;              // Ayat, Hadees, Asma and tasbeeh under 100: 30 second reels
 const MAX_COUNT = 100;            // a tasbeeh of 1000 is counted to 100 in the reel (the app keeps 1000)
 
@@ -105,12 +105,16 @@ function buildSlots(key, themes, tas, names, ctx) {
   slots.hadees = { kind: "quote", theme: themes[1], key: "hadith:" + hd.id, d: dH, dur: REEL_SEC, heading: dH.tag,
     caption: fitCaption([dH.tag + " \uD83C\uDF19", "", dH.ar, "", dH.ur, "", dH.en, "", "\u2014 " + dH.ref], TAGS.hadees) };
 
-  const target = Math.min(MAX_COUNT, tas.target);
+  // Ayat ul Kursi keeps its own count (and the old title-card layout, its text is too long for a theme).
+  // Every other tasbeeh is shown as the app's live counter animation and counts to 100 (the app keeps its own number).
+  const isKursi = /kursi/i.test(tas.title || "") || /\u0627\u0644\u0643\u0631\u0633\u064A|\u0671\u0644\u0652\u0643\u064F\u0631\u0652\u0633\u0650/.test(tas.ar || "");
+  const target = isKursi ? Math.min(MAX_COUNT, tas.target) : MAX_COUNT;
   const t = { id: tas.id, title: tas.title, ar: tas.ar, ur: tas.ur, en: tas.en, target, appTarget: tas.target };
   const T = tasTimes(t, themeOf(themes[2]));
+  const withCard = isKursi && target < MAX_COUNT;
   slots.tasbeeh = { kind: "tasbeeh", theme: themes[2], key: "tasbeeh:" + t.id, t, heading: "Tasbeeh of the Day",
-    isFatima: t.id === ctx.fatimaId && tas.target === 100, times: T, fixedSec: target < MAX_COUNT ? REEL_SEC : 0,
-    dur: target < MAX_COUNT ? REEL_SEC : +(5 + T.dur).toFixed(2),          // the renderer decides the exact length
+    isFatima: t.id === ctx.fatimaId && tas.target === 100, times: T, noIntro: !isKursi, fixedSec: withCard ? REEL_SEC : 0,
+    dur: withCard ? REEL_SEC : +(T.dur + (isKursi ? 5 : 0)).toFixed(2),          // the renderer decides the exact length
     caption: fitCaption(["Tasbeeh of the Day \uD83C\uDF19", "", t.title + " \u00B7 " + target + "x", "", t.ar, "", t.ur || "", "", t.en || ""], TAGS.tasbeeh) };
 
   const dN = { tag: "Allah ke 3 naam", names, ref: "Asma-ul-Husna " + names.map(x => x.n).join(", ") + " / " + ctx.asma.length };

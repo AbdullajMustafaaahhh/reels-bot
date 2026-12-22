@@ -401,7 +401,7 @@
   },
   "2026-12-22": {
    "date": "2026-12-22",
-   "v": 2,
+   "v": 3,
    "themes": [
     "H3",
     "G4",
@@ -449,20 +449,21 @@
       "ar": "لَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
       "ur": "تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ظالموں میں سے ہو گیا۔",
       "en": "There is no god but You, glory be to You; indeed I was among the wrongdoers.",
-      "target": 10,
+      "target": 100,
       "appTarget": 10
      },
      "heading": "Tasbeeh of the Day",
      "isFatima": false,
      "times": {
       "per": 1,
-      "steps": 10,
+      "steps": 100,
       "step": 1,
-      "dur": 14.75
+      "dur": 104.75
      },
-     "fixedSec": 30,
-     "dur": 30,
-     "caption": "Tasbeeh of the Day 🌙\n\nLa ilaha illa anta subhanaka inni kuntu minaz-zalimin · 10x\n\nلَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ\n\nتیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ظالموں میں سے ہو گیا۔\n\nThere is no god but You, glory be to You; indeed I was among the wrongdoers.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 104.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nLa ilaha illa anta subhanaka inni kuntu minaz-zalimin · 100x\n\nلَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ\n\nتیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ظالموں میں سے ہو گیا۔\n\nThere is no god but You, glory be to You; indeed I was among the wrongdoers.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
     },
     "asma": {
      "kind": "asma",

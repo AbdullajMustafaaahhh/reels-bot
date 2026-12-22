@@ -51,7 +51,7 @@ function serve(appDir) {
 
 function jobFor(slot, s) {
   const j = { slot, kind: s.kind, theme: s.theme, dur: s.dur, heading: s.heading, sub: s.sub };
-  if (s.kind === "tasbeeh") Object.assign(j, { t: s.t, times: s.times, isFatima: s.isFatima, fixedSec: s.fixedSec });
+  if (s.kind === "tasbeeh") Object.assign(j, { t: s.t, times: s.times, isFatima: s.isFatima, fixedSec: s.fixedSec, noIntro: s.noIntro });
   else j.d = s.d;
   return j;
 }
@@ -101,7 +101,7 @@ async function main() {
   if (!report || report.date !== plan.date) report = { date: plan.date, slots: {} };
 
   const { srv, port } = await serve(o.app);
-  const browser = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required"] });
+  const browser = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required"], executablePath: process.env.CHROMIUM_PATH || undefined });
   let failed = 0;
   try {
     for (const slot of o.slots) {
