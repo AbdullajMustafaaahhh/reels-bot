@@ -1,10 +1,6 @@
 {
  "version": 1,
  "themeDeck": [
-  "H3",
-  "G4",
-  "D1",
-  "C1",
   "D3",
   "G3",
   "E3",
@@ -40,16 +36,19 @@
   "D2",
   "C3",
   "H2",
-  "F4"
+  "F4",
+  "H3",
+  "G4",
+  "D1",
+  "C1"
  ],
  "lastThemes": [
-  "D2",
-  "C3",
-  "H2",
-  "F4"
+  "H3",
+  "G4",
+  "D1",
+  "C1"
  ],
  "tasDeck": [
-  "b1000000-0000-4000-8000-000000000001",
   "00000000-0000-4000-8000-000000000004",
   "b1000000-0000-4000-8000-000000000014",
   "b1000000-0000-4000-8000-000000000015",
@@ -82,10 +81,11 @@
   "b1000000-0000-4000-8000-000000000027"
  ],
  "tasCycle": [
-  "6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b"
+  "6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b",
+  "b1000000-0000-4000-8000-000000000001"
  ],
- "lastTas": "6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b",
- "asmaNext": 3,
+ "lastTas": "b1000000-0000-4000-8000-000000000001",
+ "asmaNext": 6,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -284,6 +284,17 @@
    "slot": "daily",
    "weekday": null,
    "target": 1000
+  },
+  {
+   "id": "b1000000-0000-4000-8000-000000000007",
+   "title": "La ilaha illallahu wahdahu la sharika lah",
+   "ar": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+   "ur": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، بادشاہی اور تعریف اسی کی ہے اور وہ ہر چیز پر قادر ہے۔",
+   "en": "There is no god but Allah alone, without partner; His is the dominion and the praise, and He has power over all things.",
+   "ctx": "حدیث: جو دن میں سو بار پڑھے اس کے لیے دس غلام آزاد کرنے کا ثواب ہے اور سو نیکیاں لکھی جاتی ہیں (بخاری ۳۲۹۳، مسلم ۲۶۹۱)۔",
+   "slot": "daily",
+   "weekday": null,
+   "target": 10
   }
  ],
  "days": {
@@ -384,6 +395,107 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n1. اَللّٰهُ  —  Allah\nاللہ، ذاتِ باری تعالیٰ کا ذاتی نام\n\n2. الرَّحْمٰنُ  —  Ar-Rahman\nبے حد مہربان\n\n3. الرَّحِيْمُ  —  Ar-Raheem\nنہایت رحم کرنے والا\n\n— Asma-ul-Husna 1, 2, 3 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2026-12-22": {
+   "date": "2026-12-22",
+   "v": 2,
+   "themes": [
+    "H3",
+    "G4",
+    "D1",
+    "C1"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "H3",
+     "key": "ayah:42:43",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنۡ عَزۡمِ ٱلۡأُمُورِ",
+      "ur": "البتہ جو شخص صبر سے کام لے اور درگزر کرے، تو یہ بڑی اولوالعزمی کے کاموں میں سے ہے",
+      "en": "And whoever is patient and forgives - indeed, that is of the matters [requiring] determination",
+      "ref": "Ash-Shuraa (42:43)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nوَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنۡ عَزۡمِ ٱلۡأُمُورِ\n\nالبتہ جو شخص صبر سے کام لے اور درگزر کرے، تو یہ بڑی اولوالعزمی کے کاموں میں سے ہے\n\nAnd whoever is patient and forgives - indeed, that is of the matters [requiring] determination\n\n— Ash-Shuraa (42:43)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "G4",
+     "key": "hadith:20",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ، وَأَنَا خَيْرُكُمْ لِأَهْلِي",
+      "ur": "تم میں بہترین وہ ہے جو اپنے گھر والوں کے لیے بہترین ہو، اور میں اپنے گھر والوں کے لیے تم سب سے بہتر ہوں۔",
+      "en": "The best of you is the best to his family, and I am the best to my family.",
+      "ref": "Jami Tirmidhi · Hadith 3895"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nخَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ، وَأَنَا خَيْرُكُمْ لِأَهْلِي\n\nتم میں بہترین وہ ہے جو اپنے گھر والوں کے لیے بہترین ہو، اور میں اپنے گھر والوں کے لیے تم سب سے بہتر ہوں۔\n\nThe best of you is the best to his family, and I am the best to my family.\n\n— Jami Tirmidhi · Hadith 3895\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "D1",
+     "key": "tasbeeh:b1000000-0000-4000-8000-000000000001",
+     "t": {
+      "id": "b1000000-0000-4000-8000-000000000001",
+      "title": "La ilaha illa anta subhanaka inni kuntu minaz-zalimin",
+      "ar": "لَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+      "ur": "تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ظالموں میں سے ہو گیا۔",
+      "en": "There is no god but You, glory be to You; indeed I was among the wrongdoers.",
+      "target": 10,
+      "appTarget": 10
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 10,
+      "step": 1,
+      "dur": 14.75
+     },
+     "fixedSec": 30,
+     "dur": 30,
+     "caption": "Tasbeeh of the Day 🌙\n\nLa ilaha illa anta subhanaka inni kuntu minaz-zalimin · 10x\n\nلَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ\n\nتیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ظالموں میں سے ہو گیا۔\n\nThere is no god but You, glory be to You; indeed I was among the wrongdoers.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "C1",
+     "key": "asma:4-5-6",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 4,
+        "a": "الْمَلِكُ",
+        "e": "Al-Malik",
+        "u": "بادشاہ"
+       },
+       {
+        "n": 5,
+        "a": "الْقُدُّوسُ",
+        "e": "Al-Quddus",
+        "u": "نہایت پاک"
+       },
+       {
+        "n": 6,
+        "a": "السَّلَامُ",
+        "e": "As-Salam",
+        "u": "سلامتی دینے والا"
+       }
+      ],
+      "ref": "Asma-ul-Husna 4, 5, 6 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n4. الْمَلِكُ  —  Al-Malik\nبادشاہ\n\n5. الْقُدُّوسُ  —  Al-Quddus\nنہایت پاک\n\n6. السَّلَامُ  —  As-Salam\nسلامتی دینے والا\n\n— Asma-ul-Husna 4, 5, 6 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}
