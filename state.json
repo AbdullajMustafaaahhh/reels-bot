@@ -1,10 +1,6 @@
 {
  "version": 1,
  "themeDeck": [
-  "D3",
-  "G3",
-  "E3",
-  "B4",
   "A1",
   "C6",
   "B2",
@@ -40,16 +36,19 @@
   "H3",
   "G4",
   "D1",
-  "C1"
+  "C1",
+  "D3",
+  "G3",
+  "E3",
+  "B4"
  ],
  "lastThemes": [
-  "H3",
-  "G4",
-  "D1",
-  "C1"
+  "D3",
+  "G3",
+  "E3",
+  "B4"
  ],
  "tasDeck": [
-  "00000000-0000-4000-8000-000000000004",
   "b1000000-0000-4000-8000-000000000014",
   "b1000000-0000-4000-8000-000000000015",
   "b1000000-0000-4000-8000-000000000006",
@@ -82,10 +81,11 @@
  ],
  "tasCycle": [
   "6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b",
-  "b1000000-0000-4000-8000-000000000001"
+  "b1000000-0000-4000-8000-000000000001",
+  "00000000-0000-4000-8000-000000000004"
  ],
- "lastTas": "b1000000-0000-4000-8000-000000000001",
- "asmaNext": 6,
+ "lastTas": "00000000-0000-4000-8000-000000000004",
+ "asmaNext": 9,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -497,6 +497,108 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n4. الْمَلِكُ  —  Al-Malik\nبادشاہ\n\n5. الْقُدُّوسُ  —  Al-Quddus\nنہایت پاک\n\n6. السَّلَامُ  —  As-Salam\nسلامتی دینے والا\n\n— Asma-ul-Husna 4, 5, 6 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2026-12-23": {
+   "date": "2026-12-23",
+   "v": 3,
+   "themes": [
+    "D3",
+    "G3",
+    "E3",
+    "B4"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "D3",
+     "key": "ayah:48:4",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "هُوَ ٱلَّذِيٓ أَنزَلَ ٱلسَّكِينَةَ فِي قُلُوبِ ٱلۡمُؤۡمِنِينَ لِيَزۡدَادُوٓاْ إِيمَٰنٗا مَّعَ إِيمَٰنِهِمۡۗ وَلِلَّهِ جُنُودُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا",
+      "ur": "وہی ہے جس نے مومنوں کے دلوں میں سکینت نازل فرمائی تاکہ اپنے ایمان کے ساتھ وہ ایک ایمان اور بڑھا لیں زمین اور آسمانوں کے سب لشکر اللہ کے قبضہ قدرت میں ہیں اور وہ علیم و حکیم ہے",
+      "en": "It is He who sent down tranquillity into the hearts of the believers that they would increase in faith along with their [present] faith. And to Allah belong the soldiers of the heavens and the earth, and ever is Allah Knowing and Wise",
+      "ref": "Al-Fath (48:4)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nهُوَ ٱلَّذِيٓ أَنزَلَ ٱلسَّكِينَةَ فِي قُلُوبِ ٱلۡمُؤۡمِنِينَ لِيَزۡدَادُوٓاْ إِيمَٰنٗا مَّعَ إِيمَٰنِهِمۡۗ وَلِلَّهِ جُنُودُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا\n\nوہی ہے جس نے مومنوں کے دلوں میں سکینت نازل فرمائی تاکہ اپنے ایمان کے ساتھ وہ ایک ایمان اور بڑھا لیں زمین اور آسمانوں کے سب لشکر اللہ کے قبضہ قدرت میں ہیں اور وہ علیم و حکیم ہے\n\nIt is He who sent down tranquillity into the hearts of the believers that they would increase in faith along with their [present] faith. And to Allah belong the soldiers of the heavens and the earth, and ever is Allah Knowing and Wise\n\n— Al-Fath (48:4)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "G3",
+     "key": "hadith:21",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "أُمُّكَ ثُمَّ أُمُّكَ ثُمَّ أُمُّكَ ثُمَّ أَبُوكَ",
+      "ur": "(سب سے زیادہ حسنِ سلوک کا حق دار) تمہاری ماں، پھر تمہاری ماں، پھر تمہاری ماں، پھر تمہارا باپ۔",
+      "en": "Your mother, then your mother, then your mother, then your father.",
+      "ref": "Sahih Bukhari · Hadith 5971"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nأُمُّكَ ثُمَّ أُمُّكَ ثُمَّ أُمُّكَ ثُمَّ أَبُوكَ\n\n(سب سے زیادہ حسنِ سلوک کا حق دار) تمہاری ماں، پھر تمہاری ماں، پھر تمہاری ماں، پھر تمہارا باپ۔\n\nYour mother, then your mother, then your mother, then your father.\n\n— Sahih Bukhari · Hadith 5971\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "E3",
+     "key": "tasbeeh:00000000-0000-4000-8000-000000000004",
+     "t": {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "title": "Astaghfirullah",
+      "ar": "أَسْتَغْفِرُ اللّٰهَ",
+      "ur": "میں اللہ سے بخشش مانگتا ہوں۔",
+      "en": "I seek forgiveness from Allah.",
+      "target": 100,
+      "appTarget": 100
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 100,
+      "step": 0.8,
+      "dur": 84.75
+     },
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 84.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nAstaghfirullah · 100x\n\nأَسْتَغْفِرُ اللّٰهَ\n\nمیں اللہ سے بخشش مانگتا ہوں۔\n\nI seek forgiveness from Allah.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "B4",
+     "key": "asma:7-8-9",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 7,
+        "a": "الْمُؤْمِنُ",
+        "e": "Al-Mu'min",
+        "u": "امن دینے والا"
+       },
+       {
+        "n": 8,
+        "a": "الْمُهَيْمِنُ",
+        "e": "Al-Muhaymin",
+        "u": "نگہبان"
+       },
+       {
+        "n": 9,
+        "a": "الْعَزِيْزُ",
+        "e": "Al-Azeez",
+        "u": "زبردست، غالب"
+       }
+      ],
+      "ref": "Asma-ul-Husna 7, 8, 9 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n7. الْمُؤْمِنُ  —  Al-Mu'min\nامن دینے والا\n\n8. الْمُهَيْمِنُ  —  Al-Muhaymin\nنگہبان\n\n9. الْعَزِيْزُ  —  Al-Azeez\nزبردست، غالب\n\n— Asma-ul-Husna 7, 8, 9 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}

@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-23",
+ "slots": {
+  "ayat": {
+   "ok": true,
+   "theme": "D3",
+   "item": "ayah:48:4",
+   "seconds": 30,
+   "errors": []
+  },
+  "hadees": {
+   "ok": true,
+   "theme": "G3",
+   "item": "hadith:21",
+   "seconds": 30,
+   "errors": []
+  },
+  "tasbeeh": {
+   "ok": true,
+   "theme": "E3",
+   "item": "tasbeeh:00000000-0000-4000-8000-000000000004",
+   "seconds": 84.75,
+   "errors": []
+  },
+  "asma": {
+   "ok": true,
+   "theme": "B4",
+   "item": "asma:7-8-9",
+   "seconds": 30,
+   "errors": []
+  }
+ }
+}
