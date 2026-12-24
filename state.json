@@ -1,10 +1,6 @@
 {
  "version": 1,
  "themeDeck": [
-  "A1",
-  "C6",
-  "B2",
-  "F2",
   "E2",
   "H1",
   "E5",
@@ -40,16 +36,19 @@
   "D3",
   "G3",
   "E3",
-  "B4"
+  "B4",
+  "A1",
+  "C6",
+  "B2",
+  "F2"
  ],
  "lastThemes": [
-  "D3",
-  "G3",
-  "E3",
-  "B4"
+  "A1",
+  "C6",
+  "B2",
+  "F2"
  ],
  "tasDeck": [
-  "b1000000-0000-4000-8000-000000000014",
   "b1000000-0000-4000-8000-000000000015",
   "b1000000-0000-4000-8000-000000000006",
   "00000000-0000-4000-8000-000000000002",
@@ -82,10 +81,11 @@
  "tasCycle": [
   "6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b",
   "b1000000-0000-4000-8000-000000000001",
-  "00000000-0000-4000-8000-000000000004"
+  "00000000-0000-4000-8000-000000000004",
+  "b1000000-0000-4000-8000-000000000014"
  ],
- "lastTas": "00000000-0000-4000-8000-000000000004",
- "asmaNext": 9,
+ "lastTas": "b1000000-0000-4000-8000-000000000014",
+ "asmaNext": 12,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -599,6 +599,108 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n7. الْمُؤْمِنُ  —  Al-Mu'min\nامن دینے والا\n\n8. الْمُهَيْمِنُ  —  Al-Muhaymin\nنگہبان\n\n9. الْعَزِيْزُ  —  Al-Azeez\nزبردست، غالب\n\n— Asma-ul-Husna 7, 8, 9 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2026-12-24": {
+   "date": "2026-12-24",
+   "v": 3,
+   "themes": [
+    "A1",
+    "C6",
+    "B2",
+    "F2"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "A1",
+     "key": "ayah:49:10",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "إِنَّمَا ٱلۡمُؤۡمِنُونَ إِخۡوَةٞ فَأَصۡلِحُواْ بَيۡنَ أَخَوَيۡكُمۡۚ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُرۡحَمُونَ",
+      "ur": "مومن تو ایک دوسرے کے بھائی ہیں، لہٰذا اپنے بھائیوں کے درمیان تعلقات کو درست کرو اور اللہ سے ڈرو، امید ہے کہ تم پر رحم کیا جائے گا",
+      "en": "The believers are but brothers, so make settlement between your brothers. And fear Allah that you may receive mercy",
+      "ref": "Al-Hujurat (49:10)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nإِنَّمَا ٱلۡمُؤۡمِنُونَ إِخۡوَةٞ فَأَصۡلِحُواْ بَيۡنَ أَخَوَيۡكُمۡۚ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُرۡحَمُونَ\n\nمومن تو ایک دوسرے کے بھائی ہیں، لہٰذا اپنے بھائیوں کے درمیان تعلقات کو درست کرو اور اللہ سے ڈرو، امید ہے کہ تم پر رحم کیا جائے گا\n\nThe believers are but brothers, so make settlement between your brothers. And fear Allah that you may receive mercy\n\n— Al-Hujurat (49:10)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "C6",
+     "key": "hadith:22",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "الطُّهُورُ شَطْرُ الْإِيمَانِ",
+      "ur": "پاکیزگی آدھا ایمان ہے۔",
+      "en": "Cleanliness is half of faith.",
+      "ref": "Sahih Muslim · Hadith 223"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nالطُّهُورُ شَطْرُ الْإِيمَانِ\n\nپاکیزگی آدھا ایمان ہے۔\n\nCleanliness is half of faith.\n\n— Sahih Muslim · Hadith 223\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "B2",
+     "key": "tasbeeh:b1000000-0000-4000-8000-000000000014",
+     "t": {
+      "id": "b1000000-0000-4000-8000-000000000014",
+      "title": "Allahumma urzuqni tawbatan nasuha qablal maut",
+      "ar": "اللَّهُمَّ ارْزُقْنِي تَوْبَةً نَصُوحًا قَبْلَ الْمَوْتِ",
+      "ur": "اے اللہ! مجھے موت سے پہلے سچی توبہ نصیب فرما۔",
+      "en": "O Allah, grant me sincere repentance before death.",
+      "target": 100,
+      "appTarget": 33
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 100,
+      "step": 0.9,
+      "dur": 94.75
+     },
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 94.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nAllahumma urzuqni tawbatan nasuha qablal maut · 100x\n\nاللَّهُمَّ ارْزُقْنِي تَوْبَةً نَصُوحًا قَبْلَ الْمَوْتِ\n\nاے اللہ! مجھے موت سے پہلے سچی توبہ نصیب فرما۔\n\nO Allah, grant me sincere repentance before death.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "F2",
+     "key": "asma:10-11-12",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 10,
+        "a": "الْجَبَّارُ",
+        "e": "Al-Jabbar",
+        "u": "بگڑی بنانے والا، زور آور"
+       },
+       {
+        "n": 11,
+        "a": "الْمُتَكَبِّرُ",
+        "e": "Al-Mutakabbir",
+        "u": "بڑائی والا"
+       },
+       {
+        "n": 12,
+        "a": "الْخَالِقُ",
+        "e": "Al-Khaliq",
+        "u": "پیدا کرنے والا"
+       }
+      ],
+      "ref": "Asma-ul-Husna 10, 11, 12 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n10. الْجَبَّارُ  —  Al-Jabbar\nبگڑی بنانے والا، زور آور\n\n11. الْمُتَكَبِّرُ  —  Al-Mutakabbir\nبڑائی والا\n\n12. الْخَالِقُ  —  Al-Khaliq\nپیدا کرنے والا\n\n— Asma-ul-Husna 10, 11, 12 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}
