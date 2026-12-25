@@ -1,10 +1,6 @@
 {
  "version": 1,
  "themeDeck": [
-  "E2",
-  "H1",
-  "E5",
-  "F3",
   "C5",
   "D5",
   "H5",
@@ -40,16 +36,19 @@
   "A1",
   "C6",
   "B2",
-  "F2"
+  "F2",
+  "E2",
+  "H1",
+  "E5",
+  "F3"
  ],
  "lastThemes": [
-  "A1",
-  "C6",
-  "B2",
-  "F2"
+  "E2",
+  "H1",
+  "E5",
+  "F3"
  ],
  "tasDeck": [
-  "b1000000-0000-4000-8000-000000000015",
   "b1000000-0000-4000-8000-000000000006",
   "00000000-0000-4000-8000-000000000002",
   "00000000-0000-4000-8000-000000000003",
@@ -82,10 +81,11 @@
   "6cf9d890-8e9a-4c8b-8951-9e8d60e63f1b",
   "b1000000-0000-4000-8000-000000000001",
   "00000000-0000-4000-8000-000000000004",
-  "b1000000-0000-4000-8000-000000000014"
+  "b1000000-0000-4000-8000-000000000014",
+  "b1000000-0000-4000-8000-000000000015"
  ],
- "lastTas": "b1000000-0000-4000-8000-000000000014",
- "asmaNext": 12,
+ "lastTas": "b1000000-0000-4000-8000-000000000015",
+ "asmaNext": 15,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -701,6 +701,108 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n10. الْجَبَّارُ  —  Al-Jabbar\nبگڑی بنانے والا، زور آور\n\n11. الْمُتَكَبِّرُ  —  Al-Mutakabbir\nبڑائی والا\n\n12. الْخَالِقُ  —  Al-Khaliq\nپیدا کرنے والا\n\n— Asma-ul-Husna 10, 11, 12 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2026-12-25": {
+   "date": "2026-12-25",
+   "v": 3,
+   "themes": [
+    "E2",
+    "H1",
+    "E5",
+    "F3"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "E2",
+     "key": "ayah:49:13",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقۡنَٰكُم مِّن ذَكَرٖ وَأُنثَىٰ وَجَعَلۡنَٰكُمۡ شُعُوبٗا وَقَبَآئِلَ لِتَعَارَفُوٓاْۚ إِنَّ أَكۡرَمَكُمۡ عِندَ ٱللَّهِ أَتۡقَىٰكُمۡۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٞ",
+      "ur": "لوگو، ہم نے تم کو ایک مرد اور ایک عورت سے پیدا کیا اور پھر تمہاری قومیں اور برادریاں بنا دیں تاکہ تم ایک دوسرے کو پہچانو در حقیقت اللہ کے نزدیک تم میں سب سے زیادہ عزت والا وہ ہے جو تمہارے اندر سب سے زیادہ پرہیز گار ہے یقیناً اللہ سب کچھ جاننے والا اور باخبر ہے",
+      "en": "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you. Indeed, Allah is Knowing and Acquainted",
+      "ref": "Al-Hujurat (49:13)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nيَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقۡنَٰكُم مِّن ذَكَرٖ وَأُنثَىٰ وَجَعَلۡنَٰكُمۡ شُعُوبٗا وَقَبَآئِلَ لِتَعَارَفُوٓاْۚ إِنَّ أَكۡرَمَكُمۡ عِندَ ٱللَّهِ أَتۡقَىٰكُمۡۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٞ\n\nلوگو، ہم نے تم کو ایک مرد اور ایک عورت سے پیدا کیا اور پھر تمہاری قومیں اور برادریاں بنا دیں تاکہ تم ایک دوسرے کو پہچانو در حقیقت اللہ کے نزدیک تم میں سب سے زیادہ عزت والا وہ ہے جو تمہارے اندر سب سے زیادہ پرہیز گار ہے یقیناً اللہ سب کچھ جاننے والا اور باخبر ہے\n\nO mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you. Indeed, Allah is Knowing and Acquainted\n\n— Al-Hujurat (49:13)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "H1",
+     "key": "hadith:23",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "أَوَّلُ مَا يُحَاسَبُ بِهِ الْعَبْدُ يَوْمَ الْقِيَامَةِ مِنْ عَمَلِهِ صَلَاتُهُ",
+      "ur": "قیامت کے دن بندے سے اس کے اعمال میں سب سے پہلے نماز کا حساب لیا جائے گا۔",
+      "en": "The first deed a servant will be reckoned for on the Day of Judgement is his prayer.",
+      "ref": "Jami Tirmidhi · Hadith 413"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nأَوَّلُ مَا يُحَاسَبُ بِهِ الْعَبْدُ يَوْمَ الْقِيَامَةِ مِنْ عَمَلِهِ صَلَاتُهُ\n\nقیامت کے دن بندے سے اس کے اعمال میں سب سے پہلے نماز کا حساب لیا جائے گا۔\n\nThe first deed a servant will be reckoned for on the Day of Judgement is his prayer.\n\n— Jami Tirmidhi · Hadith 413\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "E5",
+     "key": "tasbeeh:b1000000-0000-4000-8000-000000000015",
+     "t": {
+      "id": "b1000000-0000-4000-8000-000000000015",
+      "title": "Ya Muqallibal quloob thabbit qalbi ala deenik",
+      "ar": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ",
+      "ur": "اے دلوں کو پھیرنے والے! میرے دل کو اپنے دین پر ثابت قدم رکھ۔",
+      "en": "O Turner of hearts, keep my heart firm upon Your religion.",
+      "target": 100,
+      "appTarget": 10
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 100,
+      "step": 0.8,
+      "dur": 84.75
+     },
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 84.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nYa Muqallibal quloob thabbit qalbi ala deenik · 100x\n\nيَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ\n\nاے دلوں کو پھیرنے والے! میرے دل کو اپنے دین پر ثابت قدم رکھ۔\n\nO Turner of hearts, keep my heart firm upon Your religion.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "F3",
+     "key": "asma:13-14-15",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 13,
+        "a": "الْبَارِئُ",
+        "e": "Al-Bari",
+        "u": "بنانے والا"
+       },
+       {
+        "n": 14,
+        "a": "الْمُصَوِّرُ",
+        "e": "Al-Musawwir",
+        "u": "صورت بنانے والا"
+       },
+       {
+        "n": 15,
+        "a": "الْغَفَّارُ",
+        "e": "Al-Ghaffar",
+        "u": "بہت بخشنے والا"
+       }
+      ],
+      "ref": "Asma-ul-Husna 13, 14, 15 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n13. الْبَارِئُ  —  Al-Bari\nبنانے والا\n\n14. الْمُصَوِّرُ  —  Al-Musawwir\nصورت بنانے والا\n\n15. الْغَفَّارُ  —  Al-Ghaffar\nبہت بخشنے والا\n\n— Asma-ul-Husna 13, 14, 15 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}
