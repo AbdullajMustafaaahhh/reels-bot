@@ -7,6 +7,8 @@ on:
     # every 30 minutes from 12:10 to 18:40 Pakistan time; each run posts the next reel that is due (12:30, 13:30, 15:30, 16:30)
     # and has not been posted yet, so a late or skipped GitHub run is simply caught up by the next one
     - cron: "10,40 7-13 * * *"
+  push:
+    paths: ["post-now.txt"]     # touching this file posts the next due reel (used for catching up)
   workflow_dispatch:
     inputs:
       slot:
@@ -38,7 +40,10 @@ jobs:
       - name: Which reel is due
         id: which
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "push" ]; then
+            echo "slot=auto" >> "$GITHUB_OUTPUT"
+            echo "dry=" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "slot=${{ github.event.inputs.slot }}" >> "$GITHUB_OUTPUT"
             [ "${{ github.event.inputs.dry }}" = "no" ] && echo "dry=" >> "$GITHUB_OUTPUT" || echo "dry=--dry" >> "$GITHUB_OUTPUT"
           else
