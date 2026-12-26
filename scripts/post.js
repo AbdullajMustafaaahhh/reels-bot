@@ -13,10 +13,11 @@ const GRAPH = "https://graph.facebook.com/v21.0";
 const args = process.argv.slice(2);
 const opt = (n, d) => { const i = args.indexOf("--" + n); return i >= 0 ? args[i + 1] : d; };
 const DRY = args.includes("--dry");
-const slot = opt("slot");
+let slot = opt("slot");
+const DUE = { ayat: "12:30", hadees: "13:30", tasbeeh: "15:30", asma: "16:30" };   // Pakistan time
 const pkt = new Date(Date.now() + 5 * 3600 * 1000).toISOString().slice(0, 10);   // today in Pakistan
 const date = opt("date", pkt);
-if (!["ayat", "hadees", "tasbeeh", "asma"].includes(slot)) { console.error("Use --slot ayat|hadees|tasbeeh|asma"); process.exit(2); }
+if (slot !== "auto" && !DUE[slot]) { console.error("Use --slot auto|ayat|hadees|tasbeeh|asma"); process.exit(2); }
 
 const UID = process.env.IG_USER_ID, TOKEN = process.env.IG_ACCESS_TOKEN;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -33,6 +34,14 @@ async function api(method, url, body) {
 
 (async () => {
   const log = fs.existsSync(logPath) ? JSON.parse(fs.readFileSync(logPath, "utf8")) : null;
+  if (slot === "auto") {
+    // catch-up mode: post the first reel whose time has passed and which is not posted yet (one per run)
+    if (!log || !log.slots) { console.log("Today's reels are not ready yet - nothing to do."); return; }
+    const nowPkt = new Date(Date.now() + 5 * 3600 * 1000).toISOString().slice(11, 16);
+    slot = Object.keys(DUE).find(k => DUE[k] <= nowPkt && log.slots[k] && log.slots[k].ok && !(log.slots[k].instagram && log.slots[k].instagram.id));
+    if (!slot) { console.log("Nothing due right now (" + nowPkt + " PKT)."); return; }
+    console.log("Due now: " + slot);
+  }
   if (!log || !log.slots || !log.slots[slot]) throw new Error("No log for " + date + " (daily run not finished?)");
   const L = log.slots[slot];
   if (!L.ok) { console.log("Reel " + slot + " failed its checks today - NOT posting."); return; }

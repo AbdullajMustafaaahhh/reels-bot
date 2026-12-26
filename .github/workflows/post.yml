@@ -4,14 +4,13 @@ name: Post to Instagram
 
 on:
   schedule:
-    - cron: "30 7 * * *"      # 12:30 PKT  Ayat
-    - cron: "30 8 * * *"      # 13:30 PKT  Hadees
-    - cron: "30 10 * * *"     # 15:30 PKT  Tasbeeh
-    - cron: "30 11 * * *"     # 16:30 PKT  Asma
+    # every 30 minutes from 12:10 to 18:40 Pakistan time; each run posts the next reel that is due (12:30, 13:30, 15:30, 16:30)
+    # and has not been posted yet, so a late or skipped GitHub run is simply caught up by the next one
+    - cron: "10,40 7-13 * * *"
   workflow_dispatch:
     inputs:
       slot:
-        description: "Which reel (ayat, hadees, tasbeeh or asma)"
+        description: "Which reel (ayat, hadees, tasbeeh, asma, or auto = the next one that is due)"
         required: true
         default: "ayat"
       dry:
@@ -43,12 +42,7 @@ jobs:
             echo "slot=${{ github.event.inputs.slot }}" >> "$GITHUB_OUTPUT"
             [ "${{ github.event.inputs.dry }}" = "no" ] && echo "dry=" >> "$GITHUB_OUTPUT" || echo "dry=--dry" >> "$GITHUB_OUTPUT"
           else
-            case "${{ github.event.schedule }}" in
-              "30 7 * * *")  echo "slot=ayat" >> "$GITHUB_OUTPUT" ;;
-              "30 8 * * *")  echo "slot=hadees" >> "$GITHUB_OUTPUT" ;;
-              "30 10 * * *") echo "slot=tasbeeh" >> "$GITHUB_OUTPUT" ;;
-              "30 11 * * *") echo "slot=asma" >> "$GITHUB_OUTPUT" ;;
-            esac
+            echo "slot=auto" >> "$GITHUB_OUTPUT"
             echo "dry=" >> "$GITHUB_OUTPUT"
           fi
 
