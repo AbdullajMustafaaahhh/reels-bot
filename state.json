@@ -1,10 +1,6 @@
 {
  "version": 1,
  "themeDeck": [
-  "C5",
-  "D5",
-  "H5",
-  "E4",
   "C2",
   "F5",
   "G5",
@@ -40,16 +36,19 @@
   "E2",
   "H1",
   "E5",
-  "F3"
+  "F3",
+  "C5",
+  "D5",
+  "H5",
+  "E4"
  ],
  "lastThemes": [
-  "E2",
-  "H1",
-  "E5",
-  "F3"
+  "C5",
+  "D5",
+  "H5",
+  "E4"
  ],
  "tasDeck": [
-  "b1000000-0000-4000-8000-000000000006",
   "00000000-0000-4000-8000-000000000002",
   "00000000-0000-4000-8000-000000000003",
   "b1000000-0000-4000-8000-000000000025",
@@ -82,10 +81,11 @@
   "b1000000-0000-4000-8000-000000000001",
   "00000000-0000-4000-8000-000000000004",
   "b1000000-0000-4000-8000-000000000014",
-  "b1000000-0000-4000-8000-000000000015"
+  "b1000000-0000-4000-8000-000000000015",
+  "b1000000-0000-4000-8000-000000000006"
  ],
- "lastTas": "b1000000-0000-4000-8000-000000000015",
- "asmaNext": 15,
+ "lastTas": "b1000000-0000-4000-8000-000000000006",
+ "asmaNext": 18,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -803,6 +803,108 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n13. الْبَارِئُ  —  Al-Bari\nبنانے والا\n\n14. الْمُصَوِّرُ  —  Al-Musawwir\nصورت بنانے والا\n\n15. الْغَفَّارُ  —  Al-Ghaffar\nبہت بخشنے والا\n\n— Asma-ul-Husna 13, 14, 15 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2026-12-26": {
+   "date": "2026-12-26",
+   "v": 3,
+   "themes": [
+    "C5",
+    "D5",
+    "H5",
+    "E4"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "C5",
+     "key": "ayah:51:55",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "وَذَكِّرۡ فَإِنَّ ٱلذِّكۡرَىٰ تَنفَعُ ٱلۡمُؤۡمِنِينَ",
+      "ur": "البتہ نصیحت کرتے رہو، کیونکہ نصیحت ایمان لانے والوں کے لیے نافع ہے",
+      "en": "And remind, for indeed, the reminder benefits the believers",
+      "ref": "Adh-Dhariyat (51:55)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nوَذَكِّرۡ فَإِنَّ ٱلذِّكۡرَىٰ تَنفَعُ ٱلۡمُؤۡمِنِينَ\n\nالبتہ نصیحت کرتے رہو، کیونکہ نصیحت ایمان لانے والوں کے لیے نافع ہے\n\nAnd remind, for indeed, the reminder benefits the believers\n\n— Adh-Dhariyat (51:55)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "D5",
+     "key": "hadith:24",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "مَنْ صَلَّى الصُّبْحَ فَهُوَ فِي ذِمَّةِ اللَّهِ",
+      "ur": "جس نے فجر کی نماز پڑھ لی وہ اللہ کی حفاظت میں ہے۔",
+      "en": "Whoever prays Fajr is under Allah's protection.",
+      "ref": "Sahih Muslim · Hadith 657"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nمَنْ صَلَّى الصُّبْحَ فَهُوَ فِي ذِمَّةِ اللَّهِ\n\nجس نے فجر کی نماز پڑھ لی وہ اللہ کی حفاظت میں ہے۔\n\nWhoever prays Fajr is under Allah's protection.\n\n— Sahih Muslim · Hadith 657\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "H5",
+     "key": "tasbeeh:b1000000-0000-4000-8000-000000000006",
+     "t": {
+      "id": "b1000000-0000-4000-8000-000000000006",
+      "title": "Astaghfirullahal Azim",
+      "ar": "أَسْتَغْفِرُ اللَّهَ",
+      "ur": "میں اللہ سے بخشش مانگتا ہوں۔",
+      "en": "I seek forgiveness from Allah.",
+      "target": 100,
+      "appTarget": 1000
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 100,
+      "step": 1,
+      "dur": 104.75
+     },
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 104.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nAstaghfirullahal Azim · 100x\n\nأَسْتَغْفِرُ اللَّهَ\n\nمیں اللہ سے بخشش مانگتا ہوں۔\n\nI seek forgiveness from Allah.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "E4",
+     "key": "asma:16-17-18",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 16,
+        "a": "الْقَهَّارُ",
+        "e": "Al-Qahhar",
+        "u": "سب پر غالب"
+       },
+       {
+        "n": 17,
+        "a": "الْوَهَّابُ",
+        "e": "Al-Wahhab",
+        "u": "بہت عطا کرنے والا"
+       },
+       {
+        "n": 18,
+        "a": "الرَّزَّاقُ",
+        "e": "Ar-Razzaq",
+        "u": "رزق دینے والا"
+       }
+      ],
+      "ref": "Asma-ul-Husna 16, 17, 18 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n16. الْقَهَّارُ  —  Al-Qahhar\nسب پر غالب\n\n17. الْوَهَّابُ  —  Al-Wahhab\nبہت عطا کرنے والا\n\n18. الرَّزَّاقُ  —  Ar-Razzaq\nرزق دینے والا\n\n— Asma-ul-Husna 16, 17, 18 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}
