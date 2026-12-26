@@ -1,0 +1,66 @@
+# Posts the day's reels to Instagram, one at a time, at the suggested times (Pakistan time).
+# Needs two repository secrets: IG_USER_ID and IG_ACCESS_TOKEN (never written in any file or log).
+name: Post to Instagram
+
+on:
+  schedule:
+    - cron: "30 7 * * *"      # 12:30 PKT  Ayat
+    - cron: "30 8 * * *"      # 13:30 PKT  Hadees
+    - cron: "30 10 * * *"     # 15:30 PKT  Tasbeeh
+    - cron: "30 11 * * *"     # 16:30 PKT  Asma
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Which reel (ayat, hadees, tasbeeh or asma)"
+        required: true
+        default: "ayat"
+      dry:
+        description: "Test only, post nothing (yes/no)"
+        required: true
+        default: "yes"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: post-instagram
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Which reel is due
+        id: which
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "slot=${{ github.event.inputs.slot }}" >> "$GITHUB_OUTPUT"
+            [ "${{ github.event.inputs.dry }}" = "no" ] && echo "dry=" >> "$GITHUB_OUTPUT" || echo "dry=--dry" >> "$GITHUB_OUTPUT"
+          else
+            case "${{ github.event.schedule }}" in
+              "30 7 * * *")  echo "slot=ayat" >> "$GITHUB_OUTPUT" ;;
+              "30 8 * * *")  echo "slot=hadees" >> "$GITHUB_OUTPUT" ;;
+              "30 10 * * *") echo "slot=tasbeeh" >> "$GITHUB_OUTPUT" ;;
+              "30 11 * * *") echo "slot=asma" >> "$GITHUB_OUTPUT" ;;
+            esac
+            echo "dry=" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Post it
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: node scripts/post.js --slot "${{ steps.which.outputs.slot }}" ${{ steps.which.outputs.dry }}
+
+      - name: Remember that it was posted (so it is never posted twice)
+        run: |
+          git config user.name "reels-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add log/
+          git diff --cached --quiet || { git commit -q -m "Posted ${{ steps.which.outputs.slot }}"; git pull -q --rebase; git push -q; }

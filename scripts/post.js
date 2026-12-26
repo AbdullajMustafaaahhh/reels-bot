@@ -1,0 +1,65 @@
+#!/usr/bin/env node
+// Posts one of today's reels to Instagram with the official Instagram Graph API.
+// Usage: node scripts/post.js --slot ayat|hadees|tasbeeh|asma [--date YYYY-MM-DD] [--dry]
+// Secrets (GitHub Actions secrets only, never printed): IG_USER_ID, IG_ACCESS_TOKEN.
+// The video and caption are read from the public page the daily run published (the API needs a public video link).
+"use strict";
+const fs = require("fs");
+const path = require("path");
+
+const ROOT = path.join(__dirname, "..");
+const SITE = "https://abdullajmustafaaahhh.github.io/reels-bot";
+const GRAPH = "https://graph.facebook.com/v21.0";
+const args = process.argv.slice(2);
+const opt = (n, d) => { const i = args.indexOf("--" + n); return i >= 0 ? args[i + 1] : d; };
+const DRY = args.includes("--dry");
+const slot = opt("slot");
+const pkt = new Date(Date.now() + 5 * 3600 * 1000).toISOString().slice(0, 10);   // today in Pakistan
+const date = opt("date", pkt);
+if (!["ayat", "hadees", "tasbeeh", "asma"].includes(slot)) { console.error("Use --slot ayat|hadees|tasbeeh|asma"); process.exit(2); }
+
+const UID = process.env.IG_USER_ID, TOKEN = process.env.IG_ACCESS_TOKEN;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const logPath = path.join(ROOT, "log", date + ".json");
+
+// never let the token appear in a message
+const clean = s => String(s).split(TOKEN || "\u0000").join("***");
+async function api(method, url, body) {
+  const res = await fetch(url, { method, headers: { Authorization: "Bearer " + TOKEN, "Content-Type": "application/x-www-form-urlencoded" }, body: body ? new URLSearchParams(body).toString() : undefined });
+  const j = await res.json().catch(() => ({}));
+  if (!res.ok || j.error) throw new Error("Instagram API " + res.status + ": " + clean(JSON.stringify(j.error || j)));
+  return j;
+}
+
+(async () => {
+  const log = fs.existsSync(logPath) ? JSON.parse(fs.readFileSync(logPath, "utf8")) : null;
+  if (!log || !log.slots || !log.slots[slot]) throw new Error("No log for " + date + " (daily run not finished?)");
+  const L = log.slots[slot];
+  if (!L.ok) { console.log("Reel " + slot + " failed its checks today - NOT posting."); return; }
+  if (L.instagram && L.instagram.id) { console.log("Already posted (" + L.instagram.id + ") - nothing to do."); return; }
+
+  const base = SITE + "/" + date + "-" + slot;
+  const videoUrl = base + ".mp4";
+  const caption = (await (await fetch(base + ".txt")).text()).trim().slice(0, 2200);
+  const head = await fetch(videoUrl, { method: "HEAD" });
+  if (!head.ok) throw new Error("Video is not online yet: " + videoUrl + " (" + head.status + ")");
+  if (!caption) throw new Error("Caption is empty");
+  console.log("Reel: " + slot + " " + date + " | video " + Math.round(Number(head.headers.get("content-length") || 0) / 1e6) + " MB | caption " + caption.length + " characters");
+  if (DRY) { console.log("DRY RUN - nothing posted.\n---\n" + caption.slice(0, 200)); return; }
+  if (!UID || !TOKEN) throw new Error("IG_USER_ID / IG_ACCESS_TOKEN secret is missing");
+
+  // 1) make the reel container, 2) wait until Instagram has processed it, 3) publish
+  const c = await api("POST", GRAPH + "/" + UID + "/media", { media_type: "REELS", video_url: videoUrl, caption, share_to_feed: "true" });
+  let status = "IN_PROGRESS";
+  for (let i = 0; i < 60 && status === "IN_PROGRESS"; i++) {
+    await sleep(10000);
+    const s = await api("GET", GRAPH + "/" + c.id + "?fields=status_code,status");
+    status = s.status_code;
+    if (status === "ERROR" || status === "EXPIRED") throw new Error("Instagram could not process the video: " + clean(JSON.stringify(s)));
+  }
+  if (status !== "FINISHED") throw new Error("Instagram did not finish processing in 10 minutes (status " + status + ")");
+  const p = await api("POST", GRAPH + "/" + UID + "/media_publish", { creation_id: c.id });
+  console.log("Posted! Instagram media id " + p.id);
+  L.instagram = { id: p.id, at: new Date().toISOString() };
+  fs.writeFileSync(logPath, JSON.stringify(log, null, 1) + "\n");
+})().catch(e => { console.error("::error::" + clean(e.message)); process.exit(1); });
