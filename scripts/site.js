@@ -9,7 +9,7 @@ const { SLOT_ORDER } = require("./lib/picker");
 const ROOT = path.join(__dirname, "..");
 const SITE = path.join(ROOT, "out", "site");
 const NAMES = { ayat: "Ayat of the Day", hadees: "Hadees of the Day", tasbeeh: "Tasbeeh of the Day", asma: "Allah ke 3 naam" };
-const TIMES = { ayat: "12:30", hadees: "13:30", tasbeeh: "15:30", asma: "16:30" };   // suggested upload times (PKT)
+const TIMES = { asma: "12:30", tasbeeh: "13:30", ayat: "15:30", hadees: "16:30" };   // suggested upload times (PKT)
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
 const plan = JSON.parse(fs.readFileSync(path.join(ROOT, "out", "plan.json"), "utf8"));
