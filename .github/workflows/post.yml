@@ -3,9 +3,10 @@
 name: Post to Instagram
 
 on:
-  # schedule PAUSED 27 Dec 2026: Meta answered "API access blocked" (code 200, subcode 5258005). Put the schedule back once it is cleared:
-  #   schedule:
-  #     - cron: "*/15 7-14 * * *"
+  schedule:
+    # every 20 minutes from 12:00 to 22:40 Pakistan time. Each run posts the next due reel (12:30, 13:30, 15:30, 16:30),
+    # but never two reels within 55 minutes of each other. GitHub often starts scheduled runs late, so we ask often.
+    - cron: "*/20 7-17 * * *"
   push:
     paths: ["post-now.txt"]     # touching this file posts the next due reel (used for catching up)
   workflow_dispatch:

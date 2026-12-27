@@ -37,6 +37,9 @@ async function api(method, url, body) {
   if (slot === "auto") {
     // catch-up mode: post the first reel whose time has passed and which is not posted yet (one per run)
     if (!log || !log.slots) { console.log("Today's reels are not ready yet - nothing to do."); return; }
+    // keep at least 55 minutes between two posts (Meta can block an account that posts in quick bursts)
+    const last = Object.values(log.slots).map(v => v.instagram && Date.parse(v.instagram.at)).filter(Boolean).sort().pop();
+    if (last && Date.now() - last < 55 * 60000) { console.log("Last post was " + Math.round((Date.now() - last) / 60000) + " minutes ago - waiting for the 1 hour gap."); return; }
     const nowPkt = new Date(Date.now() + 5 * 3600 * 1000).toISOString().slice(11, 16);
     slot = Object.keys(DUE).find(k => DUE[k] <= nowPkt && log.slots[k] && log.slots[k].ok && !(log.slots[k].instagram && log.slots[k].instagram.id));
     if (!slot) { console.log("Nothing due right now (" + nowPkt + " PKT)."); return; }
