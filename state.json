@@ -1,10 +1,6 @@
 {
  "version": 1,
  "themeDeck": [
-  "C2",
-  "F5",
-  "G5",
-  "G1",
   "C4",
   "D4",
   "F1",
@@ -40,16 +36,19 @@
   "C5",
   "D5",
   "H5",
-  "E4"
+  "E4",
+  "C2",
+  "F5",
+  "G5",
+  "G1"
  ],
  "lastThemes": [
-  "C5",
-  "D5",
-  "H5",
-  "E4"
+  "C2",
+  "F5",
+  "G5",
+  "G1"
  ],
  "tasDeck": [
-  "00000000-0000-4000-8000-000000000002",
   "00000000-0000-4000-8000-000000000003",
   "b1000000-0000-4000-8000-000000000025",
   "b1000000-0000-4000-8000-000000000020",
@@ -82,10 +81,11 @@
   "00000000-0000-4000-8000-000000000004",
   "b1000000-0000-4000-8000-000000000014",
   "b1000000-0000-4000-8000-000000000015",
-  "b1000000-0000-4000-8000-000000000006"
+  "b1000000-0000-4000-8000-000000000006",
+  "00000000-0000-4000-8000-000000000002"
  ],
- "lastTas": "b1000000-0000-4000-8000-000000000006",
- "asmaNext": 18,
+ "lastTas": "00000000-0000-4000-8000-000000000002",
+ "asmaNext": 21,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -905,6 +905,108 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n16. الْقَهَّارُ  —  Al-Qahhar\nسب پر غالب\n\n17. الْوَهَّابُ  —  Al-Wahhab\nبہت عطا کرنے والا\n\n18. الرَّزَّاقُ  —  Ar-Razzaq\nرزق دینے والا\n\n— Asma-ul-Husna 16, 17, 18 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2026-12-27": {
+   "date": "2026-12-27",
+   "v": 3,
+   "themes": [
+    "C2",
+    "F5",
+    "G5",
+    "G1"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "C2",
+     "key": "ayah:51:56",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "وَمَا خَلَقۡتُ ٱلۡجِنَّ وَٱلۡإِنسَ إِلَّا لِيَعۡبُدُونِ",
+      "ur": "میں نے جن اور انسانوں کو اِس کے سوا کسی کام کے لیے پیدا نہیں کیا ہے کہ وہ میری بندگی کریں",
+      "en": "And I did not create the jinn and mankind except to worship Me",
+      "ref": "Adh-Dhariyat (51:56)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nوَمَا خَلَقۡتُ ٱلۡجِنَّ وَٱلۡإِنسَ إِلَّا لِيَعۡبُدُونِ\n\nمیں نے جن اور انسانوں کو اِس کے سوا کسی کام کے لیے پیدا نہیں کیا ہے کہ وہ میری بندگی کریں\n\nAnd I did not create the jinn and mankind except to worship Me\n\n— Adh-Dhariyat (51:56)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "F5",
+     "key": "hadith:25",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "صَلَاةُ الْجَمَاعَةِ تَفْضُلُ صَلَاةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً",
+      "ur": "جماعت کی نماز اکیلے کی نماز سے ستائیس درجے افضل ہے۔",
+      "en": "Prayer in congregation is 27 degrees better than prayer alone.",
+      "ref": "Sahih Bukhari · Hadith 645"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nصَلَاةُ الْجَمَاعَةِ تَفْضُلُ صَلَاةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً\n\nجماعت کی نماز اکیلے کی نماز سے ستائیس درجے افضل ہے۔\n\nPrayer in congregation is 27 degrees better than prayer alone.\n\n— Sahih Bukhari · Hadith 645\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "G5",
+     "key": "tasbeeh:00000000-0000-4000-8000-000000000002",
+     "t": {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "title": "SubhanAllahi wa bihamdihi, SubhanAllahil Azeem",
+      "ar": "سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ، سُبْحَانَ اللّٰهِ الْعَظِيمِ",
+      "ur": "اللہ پاک ہے اور اسی کی تعریف ہے، عظمت والا اللہ پاک ہے۔",
+      "en": "Glory be to Allah and praise is His; glory be to Allah, the Most Great.",
+      "target": 100,
+      "appTarget": 10
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 100,
+      "step": 1.2,
+      "dur": 124.75
+     },
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 124.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nSubhanAllahi wa bihamdihi, SubhanAllahil Azeem · 100x\n\nسُبْحَانَ اللّٰهِ وَبِحَمْدِهِ، سُبْحَانَ اللّٰهِ الْعَظِيمِ\n\nاللہ پاک ہے اور اسی کی تعریف ہے، عظمت والا اللہ پاک ہے۔\n\nGlory be to Allah and praise is His; glory be to Allah, the Most Great.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "G1",
+     "key": "asma:19-20-21",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 19,
+        "a": "الْفَتَّاحُ",
+        "e": "Al-Fattah",
+        "u": "کھولنے والا، فیصلہ کرنے والا"
+       },
+       {
+        "n": 20,
+        "a": "الْعَلِيْمُ",
+        "e": "Al-Aleem",
+        "u": "سب کچھ جاننے والا"
+       },
+       {
+        "n": 21,
+        "a": "الْقَابِضُ",
+        "e": "Al-Qabid",
+        "u": "تنگی دینے والا"
+       }
+      ],
+      "ref": "Asma-ul-Husna 19, 20, 21 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n19. الْفَتَّاحُ  —  Al-Fattah\nکھولنے والا، فیصلہ کرنے والا\n\n20. الْعَلِيْمُ  —  Al-Aleem\nسب کچھ جاننے والا\n\n21. الْقَابِضُ  —  Al-Qabid\nتنگی دینے والا\n\n— Asma-ul-Husna 19, 20, 21 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}
