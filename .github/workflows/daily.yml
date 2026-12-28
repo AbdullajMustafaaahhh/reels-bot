@@ -91,3 +91,24 @@ jobs:
         run: |
           echo "::error::One or more reels failed the automatic checks and were NOT published. See the 'Render and check' step above."
           exit 1
+
+  # Posts the reels to Instagram in order (Asma, Tasbeeh, Ayat, Hadees), each at its time, 1 hour apart.
+  # It starts right after the reels are published, so it does not depend on GitHub's unreliable schedule.
+  post:
+    needs: reels
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    concurrency:
+      group: post-instagram
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Post the day's reels, one by one
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: node scripts/post.js --slot all

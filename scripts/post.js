@@ -5,6 +5,7 @@
 // The video and caption are read from the public page the daily run published (the API needs a public video link).
 "use strict";
 const fs = require("fs");
+const { spawnSync, execSync } = require("child_process");
 const path = require("path");
 
 const ROOT = path.join(__dirname, "..");
@@ -17,7 +18,7 @@ let slot = opt("slot");
 const DUE = { asma: "12:30", tasbeeh: "13:30", ayat: "15:30", hadees: "16:30" };   // Pakistan time
 const pkt = new Date(Date.now() + 5 * 3600 * 1000).toISOString().slice(0, 10);   // today in Pakistan
 const date = opt("date", pkt);
-if (slot !== "auto" && !DUE[slot]) { console.error("Use --slot auto|ayat|hadees|tasbeeh|asma"); process.exit(2); }
+if (slot !== "auto" && slot !== "all" && !DUE[slot]) { console.error("Use --slot auto|ayat|hadees|tasbeeh|asma"); process.exit(2); }
 
 const UID = process.env.IG_USER_ID, TOKEN = process.env.IG_ACCESS_TOKEN;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -32,7 +33,37 @@ async function api(method, url, body) {
   return j;
 }
 
+
+// "all" mode: one long run that posts the day's reels in order, each at its time but never closer than 1 hour apart.
+// It does not depend on GitHub's unreliable scheduler: it starts right after the daily reels are published.
+async function runAll() {
+  const t0 = Date.now(), LIMIT = 335 * 60000;
+  for (const s of Object.keys(DUE)) {
+    const log = fs.existsSync(logPath) ? JSON.parse(fs.readFileSync(logPath, "utf8")) : null;
+    if (!log || !log.slots) { console.log("No reels for " + date + " - nothing to post."); return; }
+    const L = log.slots[s];
+    if (!L || !L.ok || (L.instagram && L.instagram.id)) continue;
+    const last = Object.values(log.slots).map(v => v.instagram && Date.parse(v.instagram.at)).filter(Boolean).sort().pop() || 0;
+    const at = Math.max(Date.parse(date + "T" + DUE[s] + ":00+05:00"), last ? last + 60 * 60000 : 0);
+    const wait = at - Date.now();
+    if (wait > 0) {
+      if (Date.now() - t0 + wait > LIMIT) { console.log("Not enough time left in this run for " + s + " - the backup schedule will catch it later."); return; }
+      console.log("Waiting " + Math.round(wait / 60000) + " minutes before posting " + s + " (due " + DUE[s] + " PKT, 1 hour after the previous reel)...");
+      await sleep(wait);
+    }
+    const r = spawnSync(process.execPath, [__filename, "--slot", s, "--date", date], { stdio: "inherit", env: process.env });
+    if (r.status !== 0) { console.error("::error::Posting " + s + " failed - stopping so Meta is not hammered."); process.exit(1); }
+    if (process.env.GITHUB_ACTIONS) {   // remember it right away (never post twice, even if the run is stopped later)
+      try {
+        execSync('git config user.name "reels-bot" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add log/ && (git diff --cached --quiet || git commit -q -m "Posted ' + s + '") && git pull -q --rebase && git push -q', { stdio: "inherit" });
+      } catch (e) { console.log("::warning::Could not save the posted mark for " + s + ": " + e.message); }
+    }
+  }
+  console.log("All of today's reels are done.");
+}
+
 (async () => {
+  if (slot === "all") return runAll();
   const log = fs.existsSync(logPath) ? JSON.parse(fs.readFileSync(logPath, "utf8")) : null;
   if (slot === "auto") {
     // catch-up mode: post the first reel whose time has passed and which is not posted yet (one per run)
