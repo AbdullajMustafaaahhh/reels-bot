@@ -1,10 +1,6 @@
 {
  "version": 1,
  "themeDeck": [
-  "C4",
-  "D4",
-  "F1",
-  "E1",
   "B5",
   "B3",
   "C7",
@@ -40,16 +36,19 @@
   "C2",
   "F5",
   "G5",
-  "G1"
+  "G1",
+  "C4",
+  "D4",
+  "F1",
+  "E1"
  ],
  "lastThemes": [
-  "C2",
-  "F5",
-  "G5",
-  "G1"
+  "C4",
+  "D4",
+  "F1",
+  "E1"
  ],
  "tasDeck": [
-  "00000000-0000-4000-8000-000000000003",
   "b1000000-0000-4000-8000-000000000025",
   "b1000000-0000-4000-8000-000000000020",
   "b1000000-0000-4000-8000-000000000007",
@@ -82,10 +81,11 @@
   "b1000000-0000-4000-8000-000000000014",
   "b1000000-0000-4000-8000-000000000015",
   "b1000000-0000-4000-8000-000000000006",
-  "00000000-0000-4000-8000-000000000002"
+  "00000000-0000-4000-8000-000000000002",
+  "00000000-0000-4000-8000-000000000003"
  ],
- "lastTas": "00000000-0000-4000-8000-000000000002",
- "asmaNext": 21,
+ "lastTas": "00000000-0000-4000-8000-000000000003",
+ "asmaNext": 24,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -1007,6 +1007,108 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n19. الْفَتَّاحُ  —  Al-Fattah\nکھولنے والا، فیصلہ کرنے والا\n\n20. الْعَلِيْمُ  —  Al-Aleem\nسب کچھ جاننے والا\n\n21. الْقَابِضُ  —  Al-Qabid\nتنگی دینے والا\n\n— Asma-ul-Husna 19, 20, 21 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2026-12-28": {
+   "date": "2026-12-28",
+   "v": 3,
+   "themes": [
+    "C4",
+    "D4",
+    "F1",
+    "E1"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "C4",
+     "key": "ayah:53:39",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "وَأَن لَّيۡسَ لِلۡإِنسَٰنِ إِلَّا مَا سَعَىٰ",
+      "ur": "اور یہ کہ انسان کے لیے کچھ نہیں ہے مگر وہ جس کی اُس نے سعی کی ہے",
+      "en": "And that there is not for man except that [good] for which he strives",
+      "ref": "An-Najm (53:39)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nوَأَن لَّيۡسَ لِلۡإِنسَٰنِ إِلَّا مَا سَعَىٰ\n\nاور یہ کہ انسان کے لیے کچھ نہیں ہے مگر وہ جس کی اُس نے سعی کی ہے\n\nAnd that there is not for man except that [good] for which he strives\n\n— An-Najm (53:39)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "D4",
+     "key": "hadith:26",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "مَنْ نَسِيَ صَلَاةً فَلْيُصَلِّ إِذَا ذَكَرَهَا، لَا كَفَّارَةَ لَهَا إِلَّا ذَٰلِكَ",
+      "ur": "جو کوئی نماز بھول جائے تو جب یاد آئے اسی وقت پڑھ لے، اس کا کفارہ بس یہی ہے۔",
+      "en": "Whoever forgets a prayer should pray it when he remembers; there is no expiation for it except that.",
+      "ref": "Sahih Bukhari · Hadith 597"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nمَنْ نَسِيَ صَلَاةً فَلْيُصَلِّ إِذَا ذَكَرَهَا، لَا كَفَّارَةَ لَهَا إِلَّا ذَٰلِكَ\n\nجو کوئی نماز بھول جائے تو جب یاد آئے اسی وقت پڑھ لے، اس کا کفارہ بس یہی ہے۔\n\nWhoever forgets a prayer should pray it when he remembers; there is no expiation for it except that.\n\n— Sahih Bukhari · Hadith 597\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "F1",
+     "key": "tasbeeh:00000000-0000-4000-8000-000000000003",
+     "t": {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "title": "La hawla wa la quwwata illa billah",
+      "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ",
+      "ur": "گناہ سے بچنے کی طاقت اور نیکی کرنے کی قوت صرف اللہ کی توفیق سے ہے۔",
+      "en": "There is no power and no strength except with Allah.",
+      "target": 100,
+      "appTarget": 10
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 100,
+      "step": 1.2,
+      "dur": 124.75
+     },
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 124.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nLa hawla wa la quwwata illa billah · 100x\n\nلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ\n\nگناہ سے بچنے کی طاقت اور نیکی کرنے کی قوت صرف اللہ کی توفیق سے ہے۔\n\nThere is no power and no strength except with Allah.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "E1",
+     "key": "asma:22-23-24",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 22,
+        "a": "الْبَاسِطُ",
+        "e": "Al-Basit",
+        "u": "کشادگی دینے والا"
+       },
+       {
+        "n": 23,
+        "a": "الْخَافِضُ",
+        "e": "Al-Khafid",
+        "u": "پست کرنے والا"
+       },
+       {
+        "n": 24,
+        "a": "الرَّافِعُ",
+        "e": "Ar-Rafi",
+        "u": "بلند کرنے والا"
+       }
+      ],
+      "ref": "Asma-ul-Husna 22, 23, 24 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n22. الْبَاسِطُ  —  Al-Basit\nکشادگی دینے والا\n\n23. الْخَافِضُ  —  Al-Khafid\nپست کرنے والا\n\n24. الرَّافِعُ  —  Ar-Rafi\nبلند کرنے والا\n\n— Asma-ul-Husna 22, 23, 24 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}
