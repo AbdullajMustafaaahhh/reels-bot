@@ -103,7 +103,10 @@ jobs:
       group: post-instagram
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v4
+      - name: Get the newest bot files and today's log (the reels job has just saved them)
+        uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 20

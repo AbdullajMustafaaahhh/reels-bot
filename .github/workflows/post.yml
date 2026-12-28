@@ -8,7 +8,7 @@ on:
     # but never two reels within 55 minutes of each other. GitHub often starts scheduled runs late, so we ask often.
     - cron: "*/20 7-17 * * *"
   push:
-    paths: ["post-now.txt"]     # touching this file posts the next due reel (used for catching up)
+    paths: ["post-now.txt"]     # touching this file starts the whole day posting (used for catching up)
   workflow_dispatch:
     inputs:
       slot:
@@ -30,7 +30,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -41,7 +41,7 @@ jobs:
         id: which
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            echo "slot=auto" >> "$GITHUB_OUTPUT"
+            echo "slot=all" >> "$GITHUB_OUTPUT"
             echo "dry=" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "slot=${{ github.event.inputs.slot }}" >> "$GITHUB_OUTPUT"
