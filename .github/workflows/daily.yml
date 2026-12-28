@@ -5,11 +5,12 @@ name: Daily reels
 
 on:
   schedule:
-    - cron: "15 0 * * *"      # 00:15 UTC = 05:15 Pakistan time (GitHub can start a few minutes late)
+    - cron: "7 22 * * *"      # 22:07 UTC = 03:07 Pakistan time. GitHub starts scheduled runs hours late, so we ask very early
   workflow_dispatch: {}        # "Run workflow" button on the Actions tab
 
 permissions:
   contents: write              # save state.json + log, and publish the gh-pages branch
+  actions: write               # lets the posting job start a fresh run when it needs more than 6 hours
 
 concurrency:
   group: daily-reels
@@ -115,3 +116,9 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: node scripts/post.js --slot all
+
+      - name: Carry on in a fresh run if this one ran out of time (GITHUB_TOKEN may start workflow runs)
+        if: ${{ always() && hashFiles('continue.flag') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run post.yml --ref main -f slot=all -f dry=no

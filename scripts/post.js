@@ -37,7 +37,7 @@ async function api(method, url, body) {
 // "all" mode: one long run that posts the day's reels in order, each at its time but never closer than 1 hour apart.
 // It does not depend on GitHub's unreliable scheduler: it starts right after the daily reels are published.
 async function runAll() {
-  const t0 = Date.now(), LIMIT = 335 * 60000;
+  const t0 = Date.now(), LIMIT = Number(process.env.POST_LIMIT_MIN || 335) * 60000;
   for (const s of Object.keys(DUE)) {
     const log = fs.existsSync(logPath) ? JSON.parse(fs.readFileSync(logPath, "utf8")) : null;
     if (!log || !log.slots) { console.log("No reels for " + date + " - nothing to post."); return; }
@@ -47,8 +47,14 @@ async function runAll() {
     const at = Math.max(Date.parse(date + "T" + DUE[s] + ":00+05:00"), last ? last + 60 * 60000 : 0);
     const wait = at - Date.now();
     if (wait > 0) {
-      if (Date.now() - t0 + wait > LIMIT) { console.log("Not enough time left in this run for " + s + " - the backup schedule will catch it later."); return; }
+      const left = LIMIT - (Date.now() - t0);
       console.log("Waiting " + Math.round(wait / 60000) + " minutes before posting " + s + " (due " + DUE[s] + " PKT, 1 hour after the previous reel)...");
+      if (wait > left) {   // GitHub stops a job after 6 hours: wait what we can, then ask for a fresh run that carries on
+        await sleep(Math.max(left, 0));
+        fs.writeFileSync("continue.flag", "1");
+        console.log("Time budget of this run is used up - a new run will carry on.");
+        return;
+      }
       await sleep(wait);
     }
     const r = spawnSync(process.execPath, [__filename, "--slot", s, "--date", date], { stdio: "inherit", env: process.env });
