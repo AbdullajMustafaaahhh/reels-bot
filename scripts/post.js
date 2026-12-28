@@ -15,7 +15,7 @@ const args = process.argv.slice(2);
 const opt = (n, d) => { const i = args.indexOf("--" + n); return i >= 0 ? args[i + 1] : d; };
 const DRY = args.includes("--dry");
 let slot = opt("slot");
-const DUE = { asma: "12:30", tasbeeh: "13:30", ayat: "15:30", hadees: "16:30" };   // Pakistan time
+const DUE = { asma: "11:00", tasbeeh: "13:30", ayat: "15:30", hadees: "16:30" };   // Pakistan time
 const pkt = new Date(Date.now() + 5 * 3600 * 1000).toISOString().slice(0, 10);   // today in Pakistan
 const date = opt("date", pkt);
 if (slot !== "auto" && slot !== "all" && !DUE[slot]) { console.error("Use --slot auto|ayat|hadees|tasbeeh|asma"); process.exit(2); }

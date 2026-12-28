@@ -4,7 +4,7 @@ name: Post to Instagram
 
 on:
   schedule:
-    # every 20 minutes from 12:00 to 22:40 Pakistan time. Each run posts the next due reel (12:30 Asma, 13:30 Tasbeeh, 15:30 Ayat, 16:30 Hadees),
+    # every 20 minutes from 12:00 to 22:40 Pakistan time. Each run posts the next due reel (11:00 Asma, 13:30 Tasbeeh, 15:30 Ayat, 16:30 Hadees),
     # but never two reels within 55 minutes of each other. GitHub often starts scheduled runs late, so we ask often.
     - cron: "*/20 7-17 * * *"
   push:
