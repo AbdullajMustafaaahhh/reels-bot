@@ -1,10 +1,6 @@
 {
  "version": 1,
  "themeDeck": [
-  "B5",
-  "B3",
-  "C7",
-  "H4",
   "G2",
   "B1"
  ],
@@ -40,16 +36,19 @@
   "C4",
   "D4",
   "F1",
-  "E1"
+  "E1",
+  "B5",
+  "B3",
+  "C7",
+  "H4"
  ],
  "lastThemes": [
-  "C4",
-  "D4",
-  "F1",
-  "E1"
+  "B5",
+  "B3",
+  "C7",
+  "H4"
  ],
  "tasDeck": [
-  "b1000000-0000-4000-8000-000000000025",
   "b1000000-0000-4000-8000-000000000020",
   "b1000000-0000-4000-8000-000000000007",
   "b1000000-0000-4000-8000-000000000004",
@@ -82,10 +81,11 @@
   "b1000000-0000-4000-8000-000000000015",
   "b1000000-0000-4000-8000-000000000006",
   "00000000-0000-4000-8000-000000000002",
-  "00000000-0000-4000-8000-000000000003"
+  "00000000-0000-4000-8000-000000000003",
+  "b1000000-0000-4000-8000-000000000025"
  ],
- "lastTas": "00000000-0000-4000-8000-000000000003",
- "asmaNext": 24,
+ "lastTas": "b1000000-0000-4000-8000-000000000025",
+ "asmaNext": 27,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -1109,6 +1109,108 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n22. الْبَاسِطُ  —  Al-Basit\nکشادگی دینے والا\n\n23. الْخَافِضُ  —  Al-Khafid\nپست کرنے والا\n\n24. الرَّافِعُ  —  Ar-Rafi\nبلند کرنے والا\n\n— Asma-ul-Husna 22, 23, 24 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2026-12-29": {
+   "date": "2026-12-29",
+   "v": 3,
+   "themes": [
+    "B5",
+    "B3",
+    "C7",
+    "H4"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "B5",
+     "key": "ayah:57:4",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "هُوَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ فِي سِتَّةِ أَيَّامٖ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعۡرُجُ فِيهَاۖ وَهُوَ مَعَكُمۡ أَيۡنَ مَا كُنتُمۡۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٞ",
+      "ur": "وہی ہے جس نے آسمانوں اور زمین کو چھ دنوں میں پیدا کیا اور پھر عرش پر جلوہ فرما ہوا اُس کے علم میں ہے جو کچھ زمین میں جاتا ہے اور جو کچھ اس سے نکلتا ہے اور جو کچھ آسمان سے اترتا ہے اور جو کچھ اُس میں چڑھتا ہے وہ تمہارے ساتھ ہے جہاں بھی تم ہو جو کام بھی کرتے ہو اسے وہ دیکھ رہا ہے",
+      "en": "It is He who created the heavens and earth in six days and then established Himself above the Throne. He knows what penetrates into the earth and what emerges from it and what descends from the heaven and what ascends therein; and He is with you wherever you are. And Allah, of what you do, is Seeing",
+      "ref": "Al-Hadid (57:4)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nهُوَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ فِي سِتَّةِ أَيَّامٖ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعۡرُجُ فِيهَاۖ وَهُوَ مَعَكُمۡ أَيۡنَ مَا كُنتُمۡۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٞ\n\nوہی ہے جس نے آسمانوں اور زمین کو چھ دنوں میں پیدا کیا اور پھر عرش پر جلوہ فرما ہوا اُس کے علم میں ہے جو کچھ زمین میں جاتا ہے اور جو کچھ اس سے نکلتا ہے اور جو کچھ آسمان سے اترتا ہے اور جو کچھ اُس میں چڑھتا ہے وہ تمہارے ساتھ ہے جہاں بھی تم ہو جو کام بھی کرتے ہو اسے وہ دیکھ رہا ہے\n\nIt is He who created the heavens and earth in six days and then established Himself above the Throne. He knows what penetrates into the earth and what emerges from it and what descends from the heaven and what ascends therein; and He is with you wherever you are. And Allah, of what you do, is Seeing\n\n— Al-Hadid (57:4)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "B3",
+     "key": "hadith:27",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مَثَلُ الْجَسَدِ إِذَا اشْتَكَىٰ مِنْهُ عُضْوٌ تَدَاعَىٰ لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَّىٰ",
+      "ur": "ایمان والے آپس کی محبت، رحم اور شفقت میں ایک جسم کی طرح ہیں؛ جب اس کا ایک عضو تکلیف میں ہو تو سارا جسم بے خوابی اور بخار میں اس کا ساتھ دیتا ہے۔",
+      "en": "The believers in their love, mercy and compassion are like one body; when one part aches the whole body shares sleeplessness and fever.",
+      "ref": "Sahih Muslim · Hadith 2586"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nمَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مَثَلُ الْجَسَدِ إِذَا اشْتَكَىٰ مِنْهُ عُضْوٌ تَدَاعَىٰ لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَّىٰ\n\nایمان والے آپس کی محبت، رحم اور شفقت میں ایک جسم کی طرح ہیں؛ جب اس کا ایک عضو تکلیف میں ہو تو سارا جسم بے خوابی اور بخار میں اس کا ساتھ دیتا ہے۔\n\nThe believers in their love, mercy and compassion are like one body; when one part aches the whole body shares sleeplessness and fever.\n\n— Sahih Muslim · Hadith 2586\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "C7",
+     "key": "tasbeeh:b1000000-0000-4000-8000-000000000025",
+     "t": {
+      "id": "b1000000-0000-4000-8000-000000000025",
+      "title": "Allahumma inni as'alukal jannatal firdaws bighayri hisab",
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ الْفِرْدَوْسَ بِغَيْرِ حِسَابٍ",
+      "ur": "اے اللہ! میں تجھ سے جنت الفردوس بغیر حساب کے مانگتا ہوں۔",
+      "en": "O Allah, I ask You for Paradise al-Firdaws without reckoning.",
+      "target": 100,
+      "appTarget": 100
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 100,
+      "step": 0.9,
+      "dur": 94.75
+     },
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 94.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nAllahumma inni as'alukal jannatal firdaws bighayri hisab · 100x\n\nاللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ الْفِرْدَوْسَ بِغَيْرِ حِسَابٍ\n\nاے اللہ! میں تجھ سے جنت الفردوس بغیر حساب کے مانگتا ہوں۔\n\nO Allah, I ask You for Paradise al-Firdaws without reckoning.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "H4",
+     "key": "asma:25-26-27",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 25,
+        "a": "الْمُعِزُّ",
+        "e": "Al-Mu'izz",
+        "u": "عزت دینے والا"
+       },
+       {
+        "n": 26,
+        "a": "الْمُذِلُّ",
+        "e": "Al-Mudhill",
+        "u": "ذلت دینے والا"
+       },
+       {
+        "n": 27,
+        "a": "السَّمِيْعُ",
+        "e": "As-Sami",
+        "u": "سب سننے والا"
+       }
+      ],
+      "ref": "Asma-ul-Husna 25, 26, 27 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n25. الْمُعِزُّ  —  Al-Mu'izz\nعزت دینے والا\n\n26. الْمُذِلُّ  —  Al-Mudhill\nذلت دینے والا\n\n27. السَّمِيْعُ  —  As-Sami\nسب سننے والا\n\n— Asma-ul-Husna 25, 26, 27 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}
