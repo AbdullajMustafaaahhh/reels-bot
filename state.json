@@ -1,55 +1,54 @@
 {
  "version": 1,
  "themeDeck": [
-  "G2",
-  "B1"
- ],
- "themeCycle": [
-  "D2",
-  "C3",
-  "H2",
-  "F4",
-  "H3",
-  "G4",
-  "D1",
-  "C1",
-  "D3",
-  "G3",
-  "E3",
-  "B4",
-  "A1",
-  "C6",
-  "B2",
-  "F2",
-  "E2",
-  "H1",
-  "E5",
-  "F3",
-  "C5",
-  "D5",
-  "H5",
-  "E4",
-  "C2",
-  "F5",
   "G5",
-  "G1",
-  "C4",
+  "C2",
+  "C3",
+  "C5",
+  "C6",
   "D4",
+  "G3",
+  "B2",
+  "H1",
+  "E3",
+  "D1",
+  "E5",
   "F1",
   "E1",
-  "B5",
+  "H5",
+  "C1",
+  "F3",
+  "F2",
+  "C4",
+  "B4",
+  "D3",
+  "E2",
+  "H3",
+  "D2",
+  "F4",
+  "E4",
+  "H2",
+  "G4",
+  "D5",
+  "G1",
+  "B1",
   "B3",
-  "C7",
-  "H4"
+  "G2",
+  "H4",
+  "B5",
+  "C7"
+ ],
+ "themeCycle": [
+  "F5",
+  "A1"
  ],
  "lastThemes": [
-  "B5",
-  "B3",
-  "C7",
-  "H4"
+  "G2",
+  "B1",
+  "F5",
+  "A1"
  ],
  "tasDeck": [
-  "b1000000-0000-4000-8000-000000000020",
   "b1000000-0000-4000-8000-000000000007",
   "b1000000-0000-4000-8000-000000000004",
   "b1000000-0000-4000-8000-000000000024",
@@ -82,10 +81,11 @@
   "b1000000-0000-4000-8000-000000000006",
   "00000000-0000-4000-8000-000000000002",
   "00000000-0000-4000-8000-000000000003",
-  "b1000000-0000-4000-8000-000000000025"
+  "b1000000-0000-4000-8000-000000000025",
+  "b1000000-0000-4000-8000-000000000020"
  ],
- "lastTas": "b1000000-0000-4000-8000-000000000025",
- "asmaNext": 27,
+ "lastTas": "b1000000-0000-4000-8000-000000000020",
+ "asmaNext": 30,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -1211,6 +1211,108 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n25. الْمُعِزُّ  —  Al-Mu'izz\nعزت دینے والا\n\n26. الْمُذِلُّ  —  Al-Mudhill\nذلت دینے والا\n\n27. السَّمِيْعُ  —  As-Sami\nسب سننے والا\n\n— Asma-ul-Husna 25, 26, 27 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2026-12-30": {
+   "date": "2026-12-30",
+   "v": 3,
+   "themes": [
+    "G2",
+    "B1",
+    "F5",
+    "A1"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "G2",
+     "key": "ayah:57:22-23",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "مَآ أَصَابَ مِن مُّصِيبَةٖ فِي ٱلۡأَرۡضِ وَلَا فِيٓ أَنفُسِكُمۡ إِلَّا فِي كِتَٰبٖ مِّن قَبۡلِ أَن نَّبۡرَأَهَآۚ إِنَّ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرٞ لِّكَيۡلَا تَأۡسَوۡاْ عَلَىٰ مَا فَاتَكُمۡ وَلَا تَفۡرَحُواْ بِمَآ ءَاتَىٰكُمۡۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٍ",
+      "ur": "کوئی مصیبت ایسی نہیں ہے جو زمین میں یا تمہارے اپنے نفس پر نازل ہوتی ہو اور ہم نے اس کو پیدا کرنے سے پہلے ایک کتاب میں لکھ نہ رکھا ہو ایسا کرنا اللہ کے لیے بہت آسان کام ہے (یہ سب کچھ اس لیے ہے) تاکہ جو کچھ بھی نقصان تمہیں ہو اس پر تم دل شکستہ نہ ہو اور جو کچھ اللہ تمہیں عطا فرمائے اس پر پھول نہ جاؤ اللہ ایسے لوگوں کو پسند نہیں کرتا جو اپنے آپ کو بڑی چیز سمجھتے ہیں اور فخر جتاتے ہیں",
+      "en": "No disaster strikes upon the earth or among yourselves except that it is in a register before We bring it into being - indeed that, for Allah, is easy In order that you not despair over what has eluded you and not exult [in pride] over what He has given you. And Allah does not like everyone self-deluded and boastful",
+      "ref": "Al-Hadid (57:22-23)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nمَآ أَصَابَ مِن مُّصِيبَةٖ فِي ٱلۡأَرۡضِ وَلَا فِيٓ أَنفُسِكُمۡ إِلَّا فِي كِتَٰبٖ مِّن قَبۡلِ أَن نَّبۡرَأَهَآۚ إِنَّ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرٞ لِّكَيۡلَا تَأۡسَوۡاْ عَلَىٰ مَا فَاتَكُمۡ وَلَا تَفۡرَحُواْ بِمَآ ءَاتَىٰكُمۡۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٍ\n\nکوئی مصیبت ایسی نہیں ہے جو زمین میں یا تمہارے اپنے نفس پر نازل ہوتی ہو اور ہم نے اس کو پیدا کرنے سے پہلے ایک کتاب میں لکھ نہ رکھا ہو ایسا کرنا اللہ کے لیے بہت آسان کام ہے (یہ سب کچھ اس لیے ہے) تاکہ جو کچھ بھی نقصان تمہیں ہو اس پر تم دل شکستہ نہ ہو اور جو کچھ اللہ تمہیں عطا فرمائے اس پر پھول نہ جاؤ اللہ ایسے لوگوں کو پسند نہیں کرتا جو اپنے آپ کو بڑی چیز سمجھتے ہیں اور فخر جتاتے ہیں\n\nNo disaster strikes upon the earth or among yourselves except that it is in a register before We bring it into being - indeed that, for Allah, is easy In order that you not despair over what has eluded you and not exult [in pride] over what He has given you. And Allah does not like everyone self-deluded and boastful\n\n— Al-Hadid (57:22-23)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "B1",
+     "key": "hadith:28",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+      "ur": "جس نے ایمان اور ثواب کی نیت سے رمضان کے روزے رکھے اس کے پچھلے گناہ معاف کر دیے گئے۔",
+      "en": "Whoever fasts Ramadan with faith and seeking reward, his previous sins are forgiven.",
+      "ref": "Sahih Bukhari · Hadith 38"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nمَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ\n\nجس نے ایمان اور ثواب کی نیت سے رمضان کے روزے رکھے اس کے پچھلے گناہ معاف کر دیے گئے۔\n\nWhoever fasts Ramadan with faith and seeking reward, his previous sins are forgiven.\n\n— Sahih Bukhari · Hadith 38\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "F5",
+     "key": "tasbeeh:b1000000-0000-4000-8000-000000000020",
+     "t": {
+      "id": "b1000000-0000-4000-8000-000000000020",
+      "title": "Subhanallahi wa bihamdihi",
+      "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+      "ur": "اللہ پاک ہے اور اسی کی تعریف ہے۔",
+      "en": "Glory be to Allah and praise be to Him.",
+      "target": 100,
+      "appTarget": 100
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 100,
+      "step": 1.2,
+      "dur": 124.75
+     },
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 124.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nSubhanallahi wa bihamdihi · 100x\n\nسُبْحَانَ اللَّهِ وَبِحَمْدِهِ\n\nاللہ پاک ہے اور اسی کی تعریف ہے۔\n\nGlory be to Allah and praise be to Him.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "A1",
+     "key": "asma:28-29-30",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 28,
+        "a": "الْبَصِيْرُ",
+        "e": "Al-Baseer",
+        "u": "سب دیکھنے والا"
+       },
+       {
+        "n": 29,
+        "a": "الْحَكَمُ",
+        "e": "Al-Hakam",
+        "u": "فیصلہ کرنے والا"
+       },
+       {
+        "n": 30,
+        "a": "الْعَدْلُ",
+        "e": "Al-Adl",
+        "u": "سراپا انصاف"
+       }
+      ],
+      "ref": "Asma-ul-Husna 28, 29, 30 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n28. الْبَصِيْرُ  —  Al-Baseer\nسب دیکھنے والا\n\n29. الْحَكَمُ  —  Al-Hakam\nفیصلہ کرنے والا\n\n30. الْعَدْلُ  —  Al-Adl\nسراپا انصاف\n\n— Asma-ul-Husna 28, 29, 30 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}
