@@ -1,10 +1,6 @@
 {
  "version": 1,
  "themeDeck": [
-  "G5",
-  "C2",
-  "C3",
-  "C5",
   "C6",
   "D4",
   "G3",
@@ -40,16 +36,19 @@
  ],
  "themeCycle": [
   "F5",
-  "A1"
+  "A1",
+  "G5",
+  "C2",
+  "C3",
+  "C5"
  ],
  "lastThemes": [
-  "G2",
-  "B1",
-  "F5",
-  "A1"
+  "G5",
+  "C2",
+  "C3",
+  "C5"
  ],
  "tasDeck": [
-  "b1000000-0000-4000-8000-000000000007",
   "b1000000-0000-4000-8000-000000000004",
   "b1000000-0000-4000-8000-000000000024",
   "b1000000-0000-4000-8000-000000000021",
@@ -82,10 +81,11 @@
   "00000000-0000-4000-8000-000000000002",
   "00000000-0000-4000-8000-000000000003",
   "b1000000-0000-4000-8000-000000000025",
-  "b1000000-0000-4000-8000-000000000020"
+  "b1000000-0000-4000-8000-000000000020",
+  "b1000000-0000-4000-8000-000000000007"
  ],
- "lastTas": "b1000000-0000-4000-8000-000000000020",
- "asmaNext": 30,
+ "lastTas": "b1000000-0000-4000-8000-000000000007",
+ "asmaNext": 33,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -1313,6 +1313,108 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n28. الْبَصِيْرُ  —  Al-Baseer\nسب دیکھنے والا\n\n29. الْحَكَمُ  —  Al-Hakam\nفیصلہ کرنے والا\n\n30. الْعَدْلُ  —  Al-Adl\nسراپا انصاف\n\n— Asma-ul-Husna 28, 29, 30 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2026-12-31": {
+   "date": "2026-12-31",
+   "v": 3,
+   "themes": [
+    "G5",
+    "C2",
+    "C3",
+    "C5"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "G5",
+     "key": "ayah:59:10",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "وَٱلَّذِينَ جَآءُو مِنۢ بَعۡدِهِمۡ يَقُولُونَ رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلّٗا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفٞ رَّحِيمٌ",
+      "ur": "(اور وہ اُن لوگوں کے لیے بھی ہے) جو اِن اگلوں کے بعد آئے ہیں، جو کہتے ہیں کہ \"اے ہمارے رب، ہمیں اور ہمارے اُن سب بھائیوں کو بخش دے جو ہم سے پہلے ایمان لائے ہیں اور ہمارے دلوں میں اہل ایمان کے لیے کوئی بغض نہ رکھ، اے ہمارے رب، تو بڑا مہربان اور رحیم ہے",
+      "en": "And [there is a share for] those who came after them, saying, \"Our Lord, forgive us and our brothers who preceded us in faith and put not in our hearts [any] resentment toward those who have believed. Our Lord, indeed You are Kind and Merciful",
+      "ref": "Al-Hashr (59:10)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nوَٱلَّذِينَ جَآءُو مِنۢ بَعۡدِهِمۡ يَقُولُونَ رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلّٗا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفٞ رَّحِيمٌ\n\n(اور وہ اُن لوگوں کے لیے بھی ہے) جو اِن اگلوں کے بعد آئے ہیں، جو کہتے ہیں کہ \"اے ہمارے رب، ہمیں اور ہمارے اُن سب بھائیوں کو بخش دے جو ہم سے پہلے ایمان لائے ہیں اور ہمارے دلوں میں اہل ایمان کے لیے کوئی بغض نہ رکھ، اے ہمارے رب، تو بڑا مہربان اور رحیم ہے\n\nAnd [there is a share for] those who came after them, saying, \"Our Lord, forgive us and our brothers who preceded us in faith and put not in our hearts [any] resentment toward those who have believed. Our Lord, indeed You are Kind and Merciful\n\n— Al-Hashr (59:10)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "C2",
+     "key": "hadith:29",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "الدُّعَاءُ هُوَ الْعِبَادَةُ",
+      "ur": "دعا ہی عبادت ہے۔",
+      "en": "Supplication is worship.",
+      "ref": "Sunan Abu Dawud · Hadith 1479"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nالدُّعَاءُ هُوَ الْعِبَادَةُ\n\nدعا ہی عبادت ہے۔\n\nSupplication is worship.\n\n— Sunan Abu Dawud · Hadith 1479\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "C3",
+     "key": "tasbeeh:b1000000-0000-4000-8000-000000000007",
+     "t": {
+      "id": "b1000000-0000-4000-8000-000000000007",
+      "title": "La ilaha illallahu wahdahu la sharika lah",
+      "ar": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "ur": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، بادشاہی اور تعریف اسی کی ہے اور وہ ہر چیز پر قادر ہے۔",
+      "en": "There is no god but Allah alone, without partner; His is the dominion and the praise, and He has power over all things.",
+      "target": 100,
+      "appTarget": 10
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 100,
+      "step": 0.9,
+      "dur": 94.75
+     },
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 94.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nLa ilaha illallahu wahdahu la sharika lah · 100x\n\nلَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ\n\nاللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، بادشاہی اور تعریف اسی کی ہے اور وہ ہر چیز پر قادر ہے۔\n\nThere is no god but Allah alone, without partner; His is the dominion and the praise, and He has power over all things.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "C5",
+     "key": "asma:31-32-33",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 31,
+        "a": "اللَّطِيْفُ",
+        "e": "Al-Lateef",
+        "u": "نہایت مہربان، باریک بین"
+       },
+       {
+        "n": 32,
+        "a": "الْخَبِيْرُ",
+        "e": "Al-Khabeer",
+        "u": "پوری خبر رکھنے والا"
+       },
+       {
+        "n": 33,
+        "a": "الْحَلِيْمُ",
+        "e": "Al-Haleem",
+        "u": "بردبار"
+       }
+      ],
+      "ref": "Asma-ul-Husna 31, 32, 33 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n31. اللَّطِيْفُ  —  Al-Lateef\nنہایت مہربان، باریک بین\n\n32. الْخَبِيْرُ  —  Al-Khabeer\nپوری خبر رکھنے والا\n\n33. الْحَلِيْمُ  —  Al-Haleem\nبردبار\n\n— Asma-ul-Husna 31, 32, 33 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}
