@@ -1,10 +1,6 @@
 {
  "version": 1,
  "themeDeck": [
-  "C6",
-  "D4",
-  "G3",
-  "B2",
   "H1",
   "E3",
   "D1",
@@ -40,16 +36,19 @@
   "G5",
   "C2",
   "C3",
-  "C5"
+  "C5",
+  "C6",
+  "D4",
+  "G3",
+  "B2"
  ],
  "lastThemes": [
-  "G5",
-  "C2",
-  "C3",
-  "C5"
+  "C6",
+  "D4",
+  "G3",
+  "B2"
  ],
  "tasDeck": [
-  "b1000000-0000-4000-8000-000000000004",
   "b1000000-0000-4000-8000-000000000024",
   "b1000000-0000-4000-8000-000000000021",
   "b1000000-0000-4000-8000-000000000029",
@@ -82,10 +81,11 @@
   "00000000-0000-4000-8000-000000000003",
   "b1000000-0000-4000-8000-000000000025",
   "b1000000-0000-4000-8000-000000000020",
-  "b1000000-0000-4000-8000-000000000007"
+  "b1000000-0000-4000-8000-000000000007",
+  "b1000000-0000-4000-8000-000000000004"
  ],
- "lastTas": "b1000000-0000-4000-8000-000000000007",
- "asmaNext": 33,
+ "lastTas": "b1000000-0000-4000-8000-000000000004",
+ "asmaNext": 36,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -1415,6 +1415,108 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n31. اللَّطِيْفُ  —  Al-Lateef\nنہایت مہربان، باریک بین\n\n32. الْخَبِيْرُ  —  Al-Khabeer\nپوری خبر رکھنے والا\n\n33. الْحَلِيْمُ  —  Al-Haleem\nبردبار\n\n— Asma-ul-Husna 31, 32, 33 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2027-01-01": {
+   "date": "2027-01-01",
+   "v": 3,
+   "themes": [
+    "C6",
+    "D4",
+    "G3",
+    "B2"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "C6",
+     "key": "ayah:59:22",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ",
+      "ur": "وہ اللہ ہی ہے جس کے سوا کوئی معبود نہیں، غائب اور ظاہر ہر چیز کا جاننے والا، وہی رحمٰن اور رحیم ہے",
+      "en": "He is Allah, other than whom there is no deity, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful",
+      "ref": "Al-Hashr (59:22)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nهُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ\n\nوہ اللہ ہی ہے جس کے سوا کوئی معبود نہیں، غائب اور ظاہر ہر چیز کا جاننے والا، وہی رحمٰن اور رحیم ہے\n\nHe is Allah, other than whom there is no deity, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful\n\n— Al-Hashr (59:22)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "D4",
+     "key": "hadith:30",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "الْحَيَاءُ مِنَ الْإِيمَانِ",
+      "ur": "حیا ایمان کا حصہ ہے۔",
+      "en": "Modesty is part of faith.",
+      "ref": "Sahih Bukhari · Hadith 24"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nالْحَيَاءُ مِنَ الْإِيمَانِ\n\nحیا ایمان کا حصہ ہے۔\n\nModesty is part of faith.\n\n— Sahih Bukhari · Hadith 24\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "G3",
+     "key": "tasbeeh:b1000000-0000-4000-8000-000000000004",
+     "t": {
+      "id": "b1000000-0000-4000-8000-000000000004",
+      "title": "Ya Hayyu Ya Qayyumu bi-rahmatika astaghith",
+      "ar": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ",
+      "ur": "اے زندہ! اے سب کو قائم رکھنے والے! میں تیری رحمت کے وسیلے سے مدد مانگتا ہوں۔",
+      "en": "O Ever-Living, O Sustainer, I seek help through Your mercy.",
+      "target": 100,
+      "appTarget": 100
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 100,
+      "step": 1.2,
+      "dur": 124.75
+     },
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 124.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nYa Hayyu Ya Qayyumu bi-rahmatika astaghith · 100x\n\nيَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ\n\nاے زندہ! اے سب کو قائم رکھنے والے! میں تیری رحمت کے وسیلے سے مدد مانگتا ہوں۔\n\nO Ever-Living, O Sustainer, I seek help through Your mercy.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "B2",
+     "key": "asma:34-35-36",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 34,
+        "a": "الْعَظِيْمُ",
+        "e": "Al-Azeem",
+        "u": "بہت عظمت والا"
+       },
+       {
+        "n": 35,
+        "a": "الْغَفُوْرُ",
+        "e": "Al-Ghafoor",
+        "u": "بخشنے والا"
+       },
+       {
+        "n": 36,
+        "a": "الشَّكُوْرُ",
+        "e": "Ash-Shakoor",
+        "u": "قدر دان"
+       }
+      ],
+      "ref": "Asma-ul-Husna 34, 35, 36 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n34. الْعَظِيْمُ  —  Al-Azeem\nبہت عظمت والا\n\n35. الْغَفُوْرُ  —  Al-Ghafoor\nبخشنے والا\n\n36. الشَّكُوْرُ  —  Ash-Shakoor\nقدر دان\n\n— Asma-ul-Husna 34, 35, 36 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}
