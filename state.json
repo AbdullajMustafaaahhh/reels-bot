@@ -1,10 +1,6 @@
 {
  "version": 1,
  "themeDeck": [
-  "H1",
-  "E3",
-  "D1",
-  "E5",
   "F1",
   "E1",
   "H5",
@@ -40,16 +36,19 @@
   "C6",
   "D4",
   "G3",
-  "B2"
+  "B2",
+  "H1",
+  "E3",
+  "D1",
+  "E5"
  ],
  "lastThemes": [
-  "C6",
-  "D4",
-  "G3",
-  "B2"
+  "H1",
+  "E3",
+  "D1",
+  "E5"
  ],
  "tasDeck": [
-  "b1000000-0000-4000-8000-000000000024",
   "b1000000-0000-4000-8000-000000000021",
   "b1000000-0000-4000-8000-000000000029",
   "25d82938-f51a-4347-bc13-845d64c901dd",
@@ -82,10 +81,11 @@
   "b1000000-0000-4000-8000-000000000025",
   "b1000000-0000-4000-8000-000000000020",
   "b1000000-0000-4000-8000-000000000007",
-  "b1000000-0000-4000-8000-000000000004"
+  "b1000000-0000-4000-8000-000000000004",
+  "b1000000-0000-4000-8000-000000000024"
  ],
- "lastTas": "b1000000-0000-4000-8000-000000000004",
- "asmaNext": 36,
+ "lastTas": "b1000000-0000-4000-8000-000000000024",
+ "asmaNext": 39,
  "tasCache": [
   {
    "id": "00000000-0000-4000-8000-000000000002",
@@ -1517,6 +1517,108 @@
      "heading": "Allah ke 3 Naam",
      "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
      "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n34. الْعَظِيْمُ  —  Al-Azeem\nبہت عظمت والا\n\n35. الْغَفُوْرُ  —  Al-Ghafoor\nبخشنے والا\n\n36. الشَّكُوْرُ  —  Ash-Shakoor\nقدر دان\n\n— Asma-ul-Husna 34, 35, 36 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
+    }
+   },
+   "posted": {}
+  },
+  "2027-01-02": {
+   "date": "2027-01-02",
+   "v": 3,
+   "themes": [
+    "H1",
+    "E3",
+    "D1",
+    "E5"
+   ],
+   "slots": {
+    "ayat": {
+     "kind": "quote",
+     "theme": "H1",
+     "key": "ayah:64:11",
+     "d": {
+      "tag": "Ayat of the Day",
+      "ar": "مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذۡنِ ٱللَّهِۗ وَمَن يُؤۡمِنۢ بِٱللَّهِ يَهۡدِ قَلۡبَهُۥۚ وَٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٞ",
+      "ur": "کوئی مصیبت کبھی نہیں آتی مگر اللہ کے اذن ہی سے آتی ہے جو شخص اللہ پر ایمان رکھتا ہو اللہ اس کے دل کو ہدایت بخشتا ہے، اور اللہ کو ہر چیز کا علم ہے",
+      "en": "No disaster strikes except by permission of Allah. And whoever believes in Allah - He will guide his heart. And Allah is Knowing of all things",
+      "ref": "At-Taghabun (64:11)"
+     },
+     "dur": 30,
+     "heading": "Ayat of the Day",
+     "caption": "Ayat of the Day 🌙\n\nمَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذۡنِ ٱللَّهِۗ وَمَن يُؤۡمِنۢ بِٱللَّهِ يَهۡدِ قَلۡبَهُۥۚ وَٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٞ\n\nکوئی مصیبت کبھی نہیں آتی مگر اللہ کے اذن ہی سے آتی ہے جو شخص اللہ پر ایمان رکھتا ہو اللہ اس کے دل کو ہدایت بخشتا ہے، اور اللہ کو ہر چیز کا علم ہے\n\nNo disaster strikes except by permission of Allah. And whoever believes in Allah - He will guide his heart. And Allah is Knowing of all things\n\n— At-Taghabun (64:11)\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Quran #Islam #SiratEMustaqeem #AyatOfTheDay #QuranVerse #Muslim"
+    },
+    "hadees": {
+     "kind": "quote",
+     "theme": "E3",
+     "key": "hadith:31",
+     "d": {
+      "tag": "Hadees of the Day",
+      "ar": "آيَةُ الْمُنَافِقِ ثَلَاثٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ",
+      "ur": "منافق کی تین نشانیاں ہیں: بات کرے تو جھوٹ بولے، وعدہ کرے تو خلاف ورزی کرے، اور امانت دی جائے تو خیانت کرے۔",
+      "en": "The signs of a hypocrite are three: when he speaks he lies, when he promises he breaks it, when trusted he betrays.",
+      "ref": "Sahih Bukhari · Hadith 33"
+     },
+     "dur": 30,
+     "heading": "Hadees of the Day",
+     "caption": "Hadees of the Day 🌙\n\nآيَةُ الْمُنَافِقِ ثَلَاثٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ\n\nمنافق کی تین نشانیاں ہیں: بات کرے تو جھوٹ بولے، وعدہ کرے تو خلاف ورزی کرے، اور امانت دی جائے تو خیانت کرے۔\n\nThe signs of a hypocrite are three: when he speaks he lies, when he promises he breaks it, when trusted he betrays.\n\n— Sahih Bukhari · Hadith 33\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Hadith #Hadees #Islam #SiratEMustaqeem #Sunnah #Muslim"
+    },
+    "tasbeeh": {
+     "kind": "tasbeeh",
+     "theme": "D1",
+     "key": "tasbeeh:b1000000-0000-4000-8000-000000000024",
+     "t": {
+      "id": "b1000000-0000-4000-8000-000000000024",
+      "title": "Ya Arhamar Rahimeen",
+      "ar": "يَا أَرْحَمَ الرَّاحِمِينَ",
+      "ur": "اے سب رحم کرنے والوں سے زیادہ رحم کرنے والے!",
+      "en": "O Most Merciful of the merciful.",
+      "target": 100,
+      "appTarget": 100
+     },
+     "heading": "Tasbeeh of the Day",
+     "isFatima": false,
+     "times": {
+      "per": 1,
+      "steps": 100,
+      "step": 1,
+      "dur": 104.75
+     },
+     "noIntro": true,
+     "fixedSec": 0,
+     "dur": 104.75,
+     "caption": "Tasbeeh of the Day 🌙\n\nYa Arhamar Rahimeen · 100x\n\nيَا أَرْحَمَ الرَّاحِمِينَ\n\nاے سب رحم کرنے والوں سے زیادہ رحم کرنے والے!\n\nO Most Merciful of the merciful.\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #Tasbeeh #Zikr #Islam #SiratEMustaqeem #Dhikr #Muslim"
+    },
+    "asma": {
+     "kind": "asma",
+     "theme": "E5",
+     "key": "asma:37-38-39",
+     "d": {
+      "tag": "Allah ke 3 naam",
+      "names": [
+       {
+        "n": 37,
+        "a": "الْعَلِيُّ",
+        "e": "Al-Ali",
+        "u": "بلند مرتبہ"
+       },
+       {
+        "n": 38,
+        "a": "الْكَبِيْرُ",
+        "e": "Al-Kabeer",
+        "u": "بڑا"
+       },
+       {
+        "n": 39,
+        "a": "الْحَفِيْظُ",
+        "e": "Al-Hafeez",
+        "u": "حفاظت کرنے والا"
+       }
+      ],
+      "ref": "Asma-ul-Husna 37, 38, 39 / 99"
+     },
+     "dur": 30,
+     "heading": "Allah ke 3 Naam",
+     "sub": "اللہ تعالیٰ کے یہ 3 نام 100 بار پڑھیں",
+     "caption": "Allah ke 3 naam 🌙\nAllah ke ye 3 naam 100 baar parhein.\n\n37. الْعَلِيُّ  —  Al-Ali\nبلند مرتبہ\n\n38. الْكَبِيْرُ  —  Al-Kabeer\nبڑا\n\n39. الْحَفِيْظُ  —  Al-Hafeez\nحفاظت کرنے والا\n\n— Asma-ul-Husna 37, 38, 39 / 99\n\nSirat-e-Mustaqeem App @app.siratemustaqeem  #AsmaulHusna #99NamesOfAllah #Allah #Islam #SiratEMustaqeem #Muslim"
     }
    },
    "posted": {}
